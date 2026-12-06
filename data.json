@@ -1,15 +1,55 @@
 {
-  "generatedAt": "2026-12-05T05:26:46.546370+00:00",
-  "count": 123,
+  "generatedAt": "2026-12-06T05:01:58.924766+00:00",
+  "count": 124,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
-    "analysedThisRun": 3,
+    "analysedThisRun": 2,
     "reanalysedThisRun": 1,
-    "addedThisRun": 2,
+    "addedThisRun": 1,
     "pendingCount": 1
   },
   "errors": [
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20241212_HKFRS_S1_S2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024 (Caused by ConnectTimeoutError(<HTT"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231129_BCGESGA2023 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231114_ESG-Assurance-Research-2023 (Caused by ConnectTimeoutError(<HTT"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022 (Caused by ConnectTim"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement (Caused by ConnectT"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hki"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Accountants-taking-on-climate-change (Caused by ConnectTimeoutError(<HTT"
+    },
     {
       "source": "欧盟理事会",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/",
@@ -1449,6 +1489,124 @@
       ]
     },
     {
+      "id": "1f567cf72dfddc94",
+      "title": "Robots are helping to unblock Ireland’s LCD recycling bottleneck",
+      "datePublished": "2026-11-27",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "废弃物",
+      "legalStatus": "动态",
+      "originalUrl": "https://environment.ec.europa.eu/news/robots-are-helping-unblock-irelands-lcd-recycling-bottleneck-2026-11-27_en",
+      "linkVerified": true,
+      "contentHash": "c78ed9cfd55b56e1801a1de2966a6a5a88b343114e1201911d4fa701647d545c",
+      "collectedAt": "2026-12-06T05:01:58.924766+00:00",
+      "oneLiner": "欧盟环境总司报道爱尔兰企业利用机器人实现废旧LCD自动化去污与回收，助力欧盟关键原材料战略与循环经济。",
+      "eventType": "动态",
+      "impactLevel": "中",
+      "keyFacts": [
+        {
+          "fact": "爱尔兰初创企业Votechnik开发的ALR4000机器人系统每小时可处理60个LCD显示器，成功率超90%。",
+          "evidence": "robots are able to process 60 LCD displays per hour, achieving a success rate above 90%"
+        },
+        {
+          "fact": "该系统在爱尔兰KMK Metals Recycling设施运行，处理了爱尔兰约80%的废旧LCD。",
+          "evidence": "Approximately 80% of Ireland’s waste LCDs are processed through the plant"
+        },
+        {
+          "fact": "ALR4000系统已部署至芬兰Kuusakoski的Lahti设施。",
+          "evidence": "the ALR4000 plant has now also been deployed at Kuusakoski’s Lahti facility in Finland"
+        },
+        {
+          "fact": "铟、镓、硅、锂、钴和稀土磁铁被欧盟《关键原材料法案》指定为关键和战略原材料。",
+          "evidence": "All have been designated as Critical Raw Materials and a Strategic Raw Materials by the European Union under the European Critical Raw Materials Act"
+        },
+        {
+          "fact": "欧盟《循环经济法案》旨在通过促进从现有产品中回收高质量再生材料来增加供应。",
+          "evidence": "The EU’s Circular Economy Act aims to increase the supply of high-quality recycled materials"
+        }
+      ],
+      "professionalAnalysis": "本事件属于欧盟层面的技术与政策倡导动态，而非新强制性法规。当前处于技术商业化落地与政策目标对齐期，适用于欧盟电子废弃物回收及关键原材料提取产业。核心机制是通过自动化机器人解决含汞、砷等有害物质的LCD屏幕去污瓶颈，使本土回收具备经济性。该技术已在爱尔兰和芬兰实际回收厂部署。其与既有规则关系密切，直接支撑欧盟《关键原材料法案》（降低外部依赖）和《循环经济法案》（提高再生材料供应）目标。主要不确定性在于自动化去污技术的规模化复制成本、跨型号设备兼容性，以及经济提取铟等微量关键金属的技术成熟度与商业回报。",
+      "plainLanguage": "废旧电视屏幕含有毒物质，以前人工拆解太贵。现在爱尔兰公司发明了机器人，每小时能自动拆解60块屏幕，成功率超90%，让本土回收变得划算。这不仅能减少污染，还能回收铟、锂等欧盟急需的关键金属，摆脱对外依赖，非常符合欧盟发展循环经济的政策大方向。",
+      "companyImpact": {
+        "financial": "原文未披露具体财务影响。对电子废弃物回收企业而言，自动化去污可降低人工成本并创造关键金属回收收入；对制造企业可能增加合规回收成本。",
+        "compliance": "不构成直接影响。本事件为技术与政策动态，未设定新的强制性合规义务，但符合欧盟循环经济及关键原材料法案的宏观合规导向。",
+        "operations": "推动电子废弃物回收企业引入自动化去污设备（如机器人拆解线），替代传统人工拆解，提升处理效率与有害物质分离安全性。",
+        "supplyChain": "有助于欧盟本土电子及新能源产业链获取铟、镓、锂、钴等关键原材料，降低对中国及非欧盟国家原材料的进口依赖，增强供应链韧性。",
+        "disclosure": "不构成直接影响。但涉及ESG报告的企业可借此披露其在电子废弃物循环利用及关键原材料回收方面的进展。",
+        "strategy": "促使电子制造企业优化产品生态设计以利于自动化拆解；吸引资本关注电子废弃物回收及关键金属提取领域的初创技术与并购机会。"
+      },
+      "affectedIndustries": [
+        "电子废弃物回收",
+        "消费电子制造",
+        "关键原材料开采与加工",
+        "环保技术与设备"
+      ],
+      "affectedCompanyProfile": [
+        "在欧盟运营电子废弃物回收业务的企业",
+        "在欧盟销售消费电子产品的制造商",
+        "依赖铟、锂、钴等关键原材料的电子元器件及新能源企业",
+        "提供环保自动化设备的技术公司"
+      ],
+      "actions": [
+        "战略与投资部 / 研发部｜2027-06-30：评估自动化LCD去污及关键金属回收技术在现有回收产线或供应链中的技术可行性与商业回报。；产出：自动化回收技术引入可行性评估报告及投资/合作意向书",
+        "供应链管理部｜2027-12-31：梳理关键原材料（铟、镓、锂、钴等）的供应链风险，探索与欧盟本土电子废弃物回收企业建立再生材料采购合作。；产出：关键原材料供应链风险评估报告及本土再生材料采购替代方案",
+        "产品设计与研发部｜2027-12-31：研究欧盟循环经济导向，在新一代消费电子产品设计中引入易拆解和易回收理念，以适配自动化去污设备。；产出：产品生态设计优化指南及下一代产品可回收性评估报告"
+      ],
+      "monitoring": [
+        {
+          "date": "待定",
+          "milestone": "欧盟《循环经济法案》及《关键原材料法案》相关实施细则或回收目标更新。",
+          "whyItMatters": "将明确电子废弃物本土回收率及关键金属再生比例的强制性指标，直接影响相关企业的合规成本与业务布局。"
+        },
+        {
+          "date": "待定",
+          "milestone": "自动化去污及关键金属提取技术在欧盟其他成员国的规模化部署进展。",
+          "whyItMatters": "决定该技术能否真正改变欧盟关键原材料的本土供应格局，影响相关企业的供应链战略。"
+        }
+      ],
+      "analystJudgement": "分析师判断：本事件实质是欧盟委员会释放强烈政策信号：通过支持自动化回收技术，将电子废弃物转化为城市矿山，以落实关键原材料法案战略意图。预计未来欧盟将出台更多针对电子废弃物本土回收率及关键金属再生比例的激励或强制措施，提前布局自动化回收与再生材料采购的企业将获得显著的先发优势与供应链安全溢价。",
+      "confidence": "高",
+      "gaps": [
+        "欧盟《循环经济法案》对电子废弃物本土回收率及关键金属再生比例的具体强制性目标与时间表",
+        "自动化去污设备的单台采购成本、运维成本及投资回收期",
+        "从电子废弃物中经济提取铟等微量关键金属的具体技术成熟度与当前回收率"
+      ],
+      "sources": [
+        "https://environment.ec.europa.eu/news/robots-are-helping-unblock-irelands-lcd-recycling-bottleneck-2026-11-27_en"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-06T05:01:58.924766+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：原文未披露具体财务影响。对电子废弃物回收企业而言，自动化去污可降低人工成本并创造关键金属回收收入；对制造企业可能增加合规回收成本。\n合规：不构成直接影响。本事件为技术与政策动态，未设定新的强制性合规义务，但符合欧盟循环经济及关键原材料法案的宏观合规导向。\n运营：推动电子废弃物回收企业引入自动化去污设备（如机器人拆解线），替代传统人工拆解，提升处理效率与有害物质分离安全性。\n供应链：有助于欧盟本土电子及新能源产业链获取铟、镓、锂、钴等关键原材料，降低对中国及非欧盟国家原材料的进口依赖，增强供应链韧性。\n披露：不构成直接影响。但涉及ESG报告的企业可借此披露其在电子废弃物循环利用及关键原材料回收方面的进展。\n战略：促使电子制造企业优化产品生态设计以利于自动化拆解；吸引资本关注电子废弃物回收及关键金属提取领域的初创技术与并购机会。",
+      "industries": [
+        "电子废弃物回收",
+        "消费电子制造",
+        "关键原材料开采与加工",
+        "环保技术与设备"
+      ],
+      "keyPoints": [
+        "爱尔兰初创企业Votechnik开发的ALR4000机器人系统每小时可处理60个LCD显示器，成功率超90%。",
+        "该系统在爱尔兰KMK Metals Recycling设施运行，处理了爱尔兰约80%的废旧LCD。",
+        "ALR4000系统已部署至芬兰Kuusakoski的Lahti设施。",
+        "铟、镓、硅、锂、钴和稀土磁铁被欧盟《关键原材料法案》指定为关键和战略原材料。",
+        "欧盟《循环经济法案》旨在通过促进从现有产品中回收高质量再生材料来增加供应。"
+      ],
+      "actionsLegacy": [
+        "战略与投资部 / 研发部｜2027-06-30：评估自动化LCD去污及关键金属回收技术在现有回收产线或供应链中的技术可行性与商业回报。；产出：自动化回收技术引入可行性评估报告及投资/合作意向书",
+        "供应链管理部｜2027-12-31：梳理关键原材料（铟、镓、锂、钴等）的供应链风险，探索与欧盟本土电子废弃物回收企业建立再生材料采购合作。；产出：关键原材料供应链风险评估报告及本土再生材料采购替代方案",
+        "产品设计与研发部｜2027-12-31：研究欧盟循环经济导向，在新一代消费电子产品设计中引入易拆解和易回收理念，以适配自动化去污设备。；产出：产品生态设计优化指南及下一代产品可回收性评估报告"
+      ],
+      "watchItems": [
+        "待定：欧盟《循环经济法案》及《关键原材料法案》相关实施细则或回收目标更新。（将明确电子废弃物本土回收率及关键金属再生比例的强制性指标，直接影响相关企业的合规成本与业务布局。）",
+        "待定：自动化去污及关键金属提取技术在欧盟其他成员国的规模化部署进展。（决定该技术能否真正改变欧盟关键原材料的本土供应格局，影响相关企业的供应链战略。）"
+      ]
+    },
+    {
       "id": "1d957ee553fc82bb",
       "title": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知",
       "datePublished": "2026-11-26",
@@ -2122,7 +2280,7 @@
       "originalUrl": "https://www.mee.gov.cn/ywdt/hjywnews/202611/t20261123_1187193.shtml",
       "linkVerified": true,
       "contentHash": "6218447cfd417db8b4f13e5352db1588eeaf93c1d8e246f6e902309dfd241bf9",
-      "collectedAt": "2026-12-05T05:26:46.546370+00:00",
+      "collectedAt": "2026-12-06T05:01:58.924766+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -2153,7 +2311,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-05T05:26:46.546370+00:00",
+      "analysisAt": "2026-12-06T05:01:58.924766+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
