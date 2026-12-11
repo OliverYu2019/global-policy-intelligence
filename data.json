@@ -1,19 +1,44 @@
 {
-  "generatedAt": "2026-12-10T12:17:34.596647+00:00",
-  "count": 134,
+  "generatedAt": "2026-12-11T12:59:30.417998+00:00",
+  "count": 135,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
-    "analysedThisRun": 3,
+    "analysedThisRun": 1,
     "reanalysedThisRun": 0,
-    "addedThisRun": 3,
+    "addedThisRun": 1,
     "pendingCount": 0
   },
   "errors": [
     {
       "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/06_New-and-major-stds/hkfrs18/1navig18.pdf?la=en&hash=55ECF423C6A76FABBA8CD47676EACA8E",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/06_New-and-major-stds/hkfrs18/1navig18.pdf?la=en&hash=55ECF423C6A76FABBA8CD47676EACA8E: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /-"
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20241212_HKFRS_S1_S2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024 (Caused by ConnectTimeoutError(<HTT"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231129_BCGESGA2023 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231114_ESG-Assurance-Research-2023 (Caused by ConnectTimeoutError(<HTT"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022 (Caused by ConnectTim"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement (Caused by ConnectT"
     },
     {
       "source": "香港会计师公会",
@@ -47,6 +72,132 @@
     }
   ],
   "items": [
+    {
+      "id": "6d2c731e6e0964ad",
+      "title": "Stricter EU air quality rules take effect to cut pollution",
+      "datePublished": "2026-12-11",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "大气污染物",
+      "legalStatus": "已生效",
+      "originalUrl": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en",
+      "linkVerified": true,
+      "contentHash": "ab37aa168cb7ca8a9d680ede7b8e2fd62f1197344cd5bb34cc5979b95ce34aeb",
+      "collectedAt": "2026-12-11T12:59:30.417998+00:00",
+      "oneLiner": "欧盟修订版《环境空气质量指令》生效，大幅收紧PM2.5等污染物限值并赋予公民健康损害索赔权。",
+      "eventType": "法规",
+      "impactLevel": "中高",
+      "keyFacts": [
+        {
+          "fact": "修订版《环境空气质量指令》（Directive (EU) 2024/2881）于2026年12月11日正式生效。",
+          "evidence": "Stronger European air quality rules take effect today... The revised Ambient Air Quality Directive (Directive (EU) 2024/2881)"
+        },
+        {
+          "fact": "PM2.5年度限值大幅收紧，降幅超过一半，向世卫组织建议靠拢。",
+          "evidence": "it more than halves the annual limit value for fine particulate matter (PM2.5)"
+        },
+        {
+          "fact": "污染超标的成员国必须在2028年底前通过空气质量路线图。",
+          "evidence": "Member States whose pollution levels currently exceed the 2030 standards must adopt air quality roadmaps by the end of 2028"
+        },
+        {
+          "fact": "公民有权就违规行为造成的健康损害要求赔偿。",
+          "evidence": "establishing the right to claim compensation for health damage caused by rule violations"
+        },
+        {
+          "fact": "公民和NGO有权挑战国家当局在监测和减排方面的作为或不作为。",
+          "evidence": "Citizens and NGOs now have the legal right to challenge the action — or inaction — of national authorities"
+        },
+        {
+          "fact": "到2030年，空气污染的健康影响需较2005年水平减少55%。",
+          "evidence": "by 2030, the EU should reduce by 55% the health impacts of air pollution... compared to 2005 levels"
+        }
+      ],
+      "professionalAnalysis": "本次生效的修订版《环境空气质量指令》（Directive (EU) 2024/2881）是欧盟实现2050年零污染目标的核心法规。当前阶段为已生效并进入实施期，适用范围覆盖欧盟全境的12种环境空气污染物浓度标准。核心机制在于大幅收紧PM2.5等关键污染物限值，并引入“预防性行动”与“公民司法救济”双轨制。关键时间节点包括2028年底前超标成员国需提交达标路线图，以及2030年实现健康影响降低55%的中期目标。与既有规则相比，该指令不仅强化了国家层面的减排承诺，更首次赋予公民和NGO针对政府监管不力的诉讼权及健康损害索赔权。主要不确定性在于各成员国落实路线图的具体产业限制措施，以及公民索赔诉讼的司法实践尺度，这可能引发针对高排放企业的连带合规与侵权风险。",
+      "plainLanguage": "欧盟更严格的空气质量新规今天生效，把PM2.5等污染物的允许浓度大幅降低。新规不仅要求各国政府提前采取措施防止污染超标，还赋予了老百姓和环保组织起诉政府不作为的权利，如果因为污染违规导致健康受损，还可以要求赔偿。",
+      "companyImpact": {
+        "financial": "原文未披露具体财务影响数字，但企业可能面临环保设施升级的资本开支增加，以及因公民健康损害索赔产生的预计负债或营业外支出风险。",
+        "compliance": "企业需确保在欧排放符合更严格的PM2.5等限值标准；面临公民和NGO针对污染违规的司法挑战及健康损害索赔诉讼风险；需配合政府监测与建模要求。",
+        "operations": "生产设施可能需要升级废气处理和排放控制系统以满足减半的PM2.5限值；需增加环境监测设备以配合实时空气质量指数和预防性行动要求。",
+        "supplyChain": "供应链中高排放环节的原材料采购或物流可能因成员国出台更严格的局部空气质量计划而受限或增加合规成本。",
+        "disclosure": "需在ESG报告或年报中披露应对更严格空气质量标准的减排进展、环保资本开支，以及潜在的公民诉讼和索赔风险。",
+        "strategy": "在欧高排放业务面临产能限制或退出风险；推动企业向清洁能源和低碳工艺转型，以规避长期合规成本和声誉风险。"
+      },
+      "affectedIndustries": [
+        "能源",
+        "化工",
+        "钢铁",
+        "水泥",
+        "交通运输",
+        "制造业"
+      ],
+      "affectedCompanyProfile": [
+        "在欧盟境内拥有高排放生产设施的企业",
+        "在欧盟空气质量超标区域开展业务的企业",
+        "涉及化石燃料燃烧或工业废气排放的企业"
+      ],
+      "actions": [
+        "EHS/合规部｜2027年6月30日：评估在欧所有设施对修订后PM2.5及其他污染物限值的合规差距，制定废气处理设施升级或工艺改造计划。；产出：《欧盟空气质量指令合规差距评估与整改计划》",
+        "法务部｜2027年12月31日：研究公民健康损害索赔及NGO司法挑战的诉讼风险，建立污染违规事件的应急响应与法律抗辩机制。；产出：《空气质量违规诉讼风险评估与应对预案》",
+        "战略/运营部｜2028年9月30日：跟踪所在成员国2028年底前出台的空气质量路线图及地方空气质量计划，评估对当地工厂运营和产能的潜在限制。；产出：《成员国空气质量路线图对本地业务影响分析报告》"
+      ],
+      "monitoring": [
+        {
+          "date": "2028年底",
+          "milestone": "超标成员国提交2030年空气质量达标路线图",
+          "whyItMatters": "路线图将明确具体的产业限制和减排措施，直接决定企业在当地设施的运营合规要求。"
+        },
+        {
+          "date": "2030年",
+          "milestone": "实现空气污染健康影响较2005年减少55%的中期目标",
+          "whyItMatters": "标志着欧盟空气质量标准进一步向WHO建议靠拢，可能触发下一轮更严格的限值审查。"
+        }
+      ],
+      "analystJudgement": "分析师判断：该指令的最大变量在于“公民索赔权”与“NGO诉讼权”的落地。这打破了以往仅靠行政监管的局面，将合规压力直接转化为民事侵权风险。在欧高排放企业不仅面临政府罚款，更可能面临群体性健康索赔。建议企业不仅要关注排放达标，更要建立完善的健康影响评估与社区沟通机制，以防范潜在的诉讼危机。",
+      "confidence": "高",
+      "gaps": [
+        "原文未披露PM2.5具体的年度限值数值（如微克/立方米）",
+        "原文未披露公民健康损害索赔的具体举证责任和赔偿标准",
+        "原文未披露各成员国2028年路线图的具体产业限制措施"
+      ],
+      "sources": [
+        "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-11T12:59:30.417998+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：原文未披露具体财务影响数字，但企业可能面临环保设施升级的资本开支增加，以及因公民健康损害索赔产生的预计负债或营业外支出风险。\n合规：企业需确保在欧排放符合更严格的PM2.5等限值标准；面临公民和NGO针对污染违规的司法挑战及健康损害索赔诉讼风险；需配合政府监测与建模要求。\n运营：生产设施可能需要升级废气处理和排放控制系统以满足减半的PM2.5限值；需增加环境监测设备以配合实时空气质量指数和预防性行动要求。\n供应链：供应链中高排放环节的原材料采购或物流可能因成员国出台更严格的局部空气质量计划而受限或增加合规成本。\n披露：需在ESG报告或年报中披露应对更严格空气质量标准的减排进展、环保资本开支，以及潜在的公民诉讼和索赔风险。\n战略：在欧高排放业务面临产能限制或退出风险；推动企业向清洁能源和低碳工艺转型，以规避长期合规成本和声誉风险。",
+      "industries": [
+        "能源",
+        "化工",
+        "钢铁",
+        "水泥",
+        "交通运输",
+        "制造业"
+      ],
+      "keyPoints": [
+        "修订版《环境空气质量指令》（Directive (EU) 2024/2881）于2026年12月11日正式生效。",
+        "PM2.5年度限值大幅收紧，降幅超过一半，向世卫组织建议靠拢。",
+        "污染超标的成员国必须在2028年底前通过空气质量路线图。",
+        "公民有权就违规行为造成的健康损害要求赔偿。",
+        "公民和NGO有权挑战国家当局在监测和减排方面的作为或不作为。",
+        "到2030年，空气污染的健康影响需较2005年水平减少55%。"
+      ],
+      "actionsLegacy": [
+        "EHS/合规部｜2027年6月30日：评估在欧所有设施对修订后PM2.5及其他污染物限值的合规差距，制定废气处理设施升级或工艺改造计划。；产出：《欧盟空气质量指令合规差距评估与整改计划》",
+        "法务部｜2027年12月31日：研究公民健康损害索赔及NGO司法挑战的诉讼风险，建立污染违规事件的应急响应与法律抗辩机制。；产出：《空气质量违规诉讼风险评估与应对预案》",
+        "战略/运营部｜2028年9月30日：跟踪所在成员国2028年底前出台的空气质量路线图及地方空气质量计划，评估对当地工厂运营和产能的潜在限制。；产出：《成员国空气质量路线图对本地业务影响分析报告》"
+      ],
+      "watchItems": [
+        "2028年底：超标成员国提交2030年空气质量达标路线图（路线图将明确具体的产业限制和减排措施，直接决定企业在当地设施的运营合规要求。）",
+        "2030年：实现空气污染健康影响较2005年减少55%的中期目标（标志着欧盟空气质量标准进一步向WHO建议靠拢，可能触发下一轮更严格的限值审查。）"
+      ]
+    },
     {
       "id": "002b596f3ae83685",
       "title": "商务部服贸司负责人解读《数字贸易重点领域指导目录》",
