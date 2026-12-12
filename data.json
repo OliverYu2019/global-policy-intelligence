@@ -1,55 +1,15 @@
 {
-  "generatedAt": "2026-12-11T12:59:30.417998+00:00",
-  "count": 135,
+  "generatedAt": "2026-12-12T13:07:20.502625+00:00",
+  "count": 137,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
-    "analysedThisRun": 1,
+    "analysedThisRun": 2,
     "reanalysedThisRun": 0,
-    "addedThisRun": 1,
+    "addedThisRun": 2,
     "pendingCount": 0
   },
   "errors": [
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20241212_HKFRS_S1_S2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024 (Caused by ConnectTimeoutError(<HTT"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231129_BCGESGA2023 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231114_ESG-Assurance-Research-2023 (Caused by ConnectTimeoutError(<HTT"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022 (Caused by ConnectTim"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement (Caused by ConnectT"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hki"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Accountants-taking-on-climate-change (Caused by ConnectTimeoutError(<HTT"
-    },
     {
       "source": "欧盟理事会",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/",
@@ -196,6 +156,219 @@
       "watchItems": [
         "2028年底：超标成员国提交2030年空气质量达标路线图（路线图将明确具体的产业限制和减排措施，直接决定企业在当地设施的运营合规要求。）",
         "2030年：实现空气污染健康影响较2005年减少55%的中期目标（标志着欧盟空气质量标准进一步向WHO建议靠拢，可能触发下一轮更严格的限值审查。）"
+      ]
+    },
+    {
+      "id": "c86b28079a671ce8",
+      "title": "一图读懂 | 《工业园区水污染整治攻坚行动计划》",
+      "datePublished": "2026-12-11",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "水",
+      "legalStatus": "动态",
+      "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261211_1189285.shtml",
+      "linkVerified": true,
+      "contentHash": "ac18e20ad256106965b4383d1801e58abe5c5b02bb7defe4f680c6989f8b2249",
+      "collectedAt": "2026-12-12T13:07:20.502625+00:00",
+      "oneLiner": "生态环境部于2026年12月11日发布《工业园区水污染整治攻坚行动计划》政策解读。",
+      "eventType": "政策文件",
+      "impactLevel": "中",
+      "keyFacts": [
+        {
+          "fact": "生态环境部发布《工业园区水污染整治攻坚行动计划》一图读懂。",
+          "evidence": "标题“一图读懂 | 《工业园区水污染整治攻坚行动计划》”及发布日期“2026-12-11”。"
+        }
+      ],
+      "professionalAnalysis": "本事件为生态环境部发布的《工业园区水污染整治攻坚行动计划》政策解读文件。从标题判断，该计划旨在推进工业园区水污染整治工作。然而，原文仅提供了标题、发布机构及发布日期，未披露该行动计划的具体目标、整治标准、实施时间表、适用范围、核心机制及处罚措施等关键内容。当前阶段为政策发布及解读阶段。由于缺乏实质性条款，无法评估其与既有环保规则的具体衔接关系及主要不确定性。企业需等待正式文件全文发布以明确合规义务。",
+      "plainLanguage": "生态环境部发布了关于工业园区水污染整治攻坚行动计划的图解说明。不过目前提供的资料只有标题和发布时间，没有具体的整治要求、时间表和处罚规定等详细内容，企业暂时无法了解具体需要做什么。",
+      "companyImpact": {
+        "financial": "不构成直接影响",
+        "compliance": "不构成直接影响",
+        "operations": "不构成直接影响",
+        "supplyChain": "不构成直接影响",
+        "disclosure": "不构成直接影响",
+        "strategy": "不构成直接影响"
+      },
+      "affectedIndustries": [
+        "工业园区",
+        "水污染治理",
+        "环保"
+      ],
+      "affectedCompanyProfile": [
+        "涉及工业园区开发与运营的企业",
+        "涉及工业废水排放与治理的企业"
+      ],
+      "actions": [
+        "环保合规部｜2026-12-31：获取《工业园区水污染整治攻坚行动计划》正式全文，评估对本公司工业园区及水污染排放的具体合规要求。；产出：政策全文及初步合规影响评估报告"
+      ],
+      "monitoring": [
+        {
+          "date": "待定",
+          "milestone": "《工业园区水污染整治攻坚行动计划》正式全文或配套实施细则发布",
+          "whyItMatters": "目前仅有政策解读标题，需等待正式文件以明确具体整治目标、时间表和合规义务"
+        }
+      ],
+      "analystJudgement": "分析师判断：本次发布的“一图读懂”属于政策宣传与解读性质，表明该行动计划已出台或即将出台。由于原文缺失正文，无法判断其强制力与具体约束指标。建议企业密切关注生态环境部后续发布的正式文件，提前排查园区水污染隐患，防范潜在的环保合规风险。",
+      "confidence": "低",
+      "gaps": [
+        "原文缺失行动计划的具体整治目标与指标",
+        "原文缺失实施时间表与阶段性里程碑",
+        "原文缺失适用的工业园区范围与行业类别",
+        "原文缺失具体的合规要求与处罚措施",
+        "原文缺失正式文件全文"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-12T13:07:20.502625+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：不构成直接影响\n合规：不构成直接影响\n运营：不构成直接影响\n供应链：不构成直接影响\n披露：不构成直接影响\n战略：不构成直接影响",
+      "industries": [
+        "工业园区",
+        "水污染治理",
+        "环保"
+      ],
+      "keyPoints": [
+        "生态环境部发布《工业园区水污染整治攻坚行动计划》一图读懂。"
+      ],
+      "actionsLegacy": [
+        "环保合规部｜2026-12-31：获取《工业园区水污染整治攻坚行动计划》正式全文，评估对本公司工业园区及水污染排放的具体合规要求。；产出：政策全文及初步合规影响评估报告"
+      ],
+      "watchItems": [
+        "待定：《工业园区水污染整治攻坚行动计划》正式全文或配套实施细则发布（目前仅有政策解读标题，需等待正式文件以明确具体整治目标、时间表和合规义务）"
+      ]
+    },
+    {
+      "id": "405026e2209b6f89",
+      "title": "Commission opens new EUDR repositories to help firms prepare",
+      "datePublished": "2026-12-11",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "零毁林",
+      "legalStatus": "即将生效",
+      "originalUrl": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en",
+      "linkVerified": true,
+      "contentHash": "a5e1ddd6ec7a071361cb491f41cab9488212cee27ff2127080c9a7759ecf62de",
+      "collectedAt": "2026-12-12T13:07:20.502625+00:00",
+      "oneLiner": "欧盟委员会开放EUDR存储库及IT系统，为2026年12月30日正式实施的零毁林法规合规做准备。",
+      "eventType": "动态",
+      "impactLevel": "高",
+      "keyFacts": [
+        {
+          "fact": "EUDR将于2026年12月30日正式适用。",
+          "evidence": "On 30 December 2026, the EUDR will enter into application"
+        },
+        {
+          "fact": "覆盖7种最易导致毁林的商品及其衍生产品。",
+          "evidence": "covering the 7 commodities most associated with deforestation: cattle, cocoa, coffee, oil palm, rubber, soy, wood"
+        },
+        {
+          "fact": "大中型企业及木材行业中小微企业需在EUDR IT系统提交尽职调查或简化声明。",
+          "evidence": "medium and large businesses as well as micro and small companies in the timber sector... must submit a due diligence statement or a simplified declaration"
+        },
+        {
+          "fact": "欧盟委员会开放EUDR存储库，提供生产国法律和认证计划信息。",
+          "evidence": "The repositories provide public access to structured, objective, and neutral information on relevant legislation and certification schemes."
+        },
+        {
+          "fact": "EUDR IT系统已全面开放用于企业注册和提交声明。",
+          "evidence": "The EUDR IT system is fully open for registering companies and submitting due diligence statements"
+        }
+      ],
+      "professionalAnalysis": "本事件为欧盟《零毁林法规》（EUDR）正式实施前的关键配套工具落地。当前处于法规生效前夕的准备期，核心机制是通过建立由国际贸易中心维护的“立法”与“认证计划”两大公共存储库，及全面开放的EUDR IT申报系统，为企业提供合规参考与申报通道。适用范围涵盖涉及牛、可可等7类大宗商品及其衍生品的大中型企业，以及木材行业的中小微企业。与既有规则相比，EUDR取代原《欧盟木材法规》，将合规范围扩展至7类商品并引入严格尽职调查要求。主要不确定性在于，尽管系统已开放，但生产国法律信息的完整度、认证计划的认可标准，以及成员国主管当局的具体执法尺度，仍需在年底前进一步明确。",
+      "plainLanguage": "欧盟为即将在2026年底生效的《零毁林法规》上线了官方IT申报系统和两个信息存储库。相关企业现在可以注册系统并查阅生产国法律和认证信息，为年底提交产品“零毁林”尽职调查声明做最后准备。这标志着该法规的合规基础设施已全面就绪。",
+      "companyImpact": {
+        "financial": "涉及合规系统建设、供应链追溯改造、第三方认证及尽职调查的资本开支与运营成本增加；若未能合规可能导致产品无法进入欧盟市场，造成收入损失。",
+        "compliance": "必须在EUDR IT系统中注册，并在产品投放市场或出口前提交尽职调查声明或简化声明；需确保产品不涉及毁林，否则面临处罚及市场禁入风险。",
+        "operations": "需调整采购、生产和物流流程，以收集并验证7类大宗商品及衍生品的地理坐标和合规数据，确保供应链数据可追溯。",
+        "supplyChain": "需对供应商进行严格的尽职调查，获取生产地块的地理坐标信息，评估生产国相关法律风险，并可能要求供应商获取认可的认证计划。",
+        "disclosure": "需在EUDR IT系统中提交尽职调查声明，相关合规数据和供应链追溯信息可能影响ESG报告中的供应链管理及环境尽职调查披露。",
+        "strategy": "促使企业重新评估全球供应链布局，加速向“零毁林”供应商转移，可能影响原材料采购成本及市场准入策略，合规能力将成为竞争优势。"
+      },
+      "affectedIndustries": [
+        "农业",
+        "林业",
+        "食品饮料",
+        "木材加工",
+        "橡胶制品",
+        "化妆品",
+        "零售与贸易"
+      ],
+      "affectedCompanyProfile": [
+        "涉及牛、可可、咖啡、油棕、橡胶、大豆、木材及其衍生品进出口欧盟的大中型企业",
+        "欧盟木材行业的微型和小型企业",
+        "在上述7类商品供应链中承担采购、加工或分销职责的跨国企业"
+      ],
+      "actions": [
+        "供应链与合规部｜2026-12-20：在EUDR IT系统完成企业注册，并梳理涉及7类大宗商品及衍生品的产品清单，评估尽职调查数据收集进度。；产出：EUDR系统注册确认函、受影响产品清单及数据缺口分析报告",
+        "采购部｜2026-11-30：利用新开放的EUDR存储库，核查主要供应商所在生产国的相关法律，并评估现有供应商认证计划是否符合EUDR要求。；产出：供应商生产国法律风险评估报告、认证计划合规映射表",
+        "法务部｜2026-12-15：制定EUDR尽职调查声明提交标准操作流程（SOP），明确内部审批权限及系统申报责任人，确保在12月30日前具备申报能力。；产出：EUDR尽职调查声明提交SOP及内部授权矩阵"
+      ],
+      "monitoring": [
+        {
+          "date": "2026-12-30",
+          "milestone": "EUDR正式适用（enter into application）",
+          "whyItMatters": "自该日起，相关产品进入或离开欧盟市场必须提交尽职调查声明，未合规产品将被禁止交易。"
+        },
+        {
+          "date": "待定",
+          "milestone": "成员国主管当局发布具体执法指南或处罚细则",
+          "whyItMatters": "明确违规处罚力度和执法尺度，直接影响企业的合规成本与法律风险评估。"
+        },
+        {
+          "date": "待定",
+          "milestone": "EUDR存储库信息更新与完善进度",
+          "whyItMatters": "生产国法律和认证计划信息的完整度将决定企业尽职调查的效率和准确性。"
+        }
+      ],
+      "analystJudgement": "分析师判断：欧盟开放EUDR存储库和IT系统，表明监管机构正全力推进法规落地。对涉及7类大宗商品的企业而言，2026年底合规大限已不可逆转。当前最大挑战并非系统操作，而是供应链底层数据（尤其是精确到地块的地理坐标）的获取与验证。预计未来供应链追溯成本将显著上升，缺乏上游控制力的中间贸易商将面临最大的合规风险与订单流失压力。",
+      "confidence": "高",
+      "gaps": [
+        "原文未披露EUDR IT系统的具体技术接口要求及数据字段标准",
+        "原文未披露各成员国主管当局的具体处罚金额与执法细则",
+        "原文未披露存储库中目前已有多少生产国法律和认证计划被录入",
+        "原文未披露简化声明的具体适用条件与审批标准"
+      ],
+      "sources": [
+        "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-12T13:07:20.502625+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：涉及合规系统建设、供应链追溯改造、第三方认证及尽职调查的资本开支与运营成本增加；若未能合规可能导致产品无法进入欧盟市场，造成收入损失。\n合规：必须在EUDR IT系统中注册，并在产品投放市场或出口前提交尽职调查声明或简化声明；需确保产品不涉及毁林，否则面临处罚及市场禁入风险。\n运营：需调整采购、生产和物流流程，以收集并验证7类大宗商品及衍生品的地理坐标和合规数据，确保供应链数据可追溯。\n供应链：需对供应商进行严格的尽职调查，获取生产地块的地理坐标信息，评估生产国相关法律风险，并可能要求供应商获取认可的认证计划。\n披露：需在EUDR IT系统中提交尽职调查声明，相关合规数据和供应链追溯信息可能影响ESG报告中的供应链管理及环境尽职调查披露。\n战略：促使企业重新评估全球供应链布局，加速向“零毁林”供应商转移，可能影响原材料采购成本及市场准入策略，合规能力将成为竞争优势。",
+      "industries": [
+        "农业",
+        "林业",
+        "食品饮料",
+        "木材加工",
+        "橡胶制品",
+        "化妆品",
+        "零售与贸易"
+      ],
+      "keyPoints": [
+        "EUDR将于2026年12月30日正式适用。",
+        "覆盖7种最易导致毁林的商品及其衍生产品。",
+        "大中型企业及木材行业中小微企业需在EUDR IT系统提交尽职调查或简化声明。",
+        "欧盟委员会开放EUDR存储库，提供生产国法律和认证计划信息。",
+        "EUDR IT系统已全面开放用于企业注册和提交声明。"
+      ],
+      "actionsLegacy": [
+        "供应链与合规部｜2026-12-20：在EUDR IT系统完成企业注册，并梳理涉及7类大宗商品及衍生品的产品清单，评估尽职调查数据收集进度。；产出：EUDR系统注册确认函、受影响产品清单及数据缺口分析报告",
+        "采购部｜2026-11-30：利用新开放的EUDR存储库，核查主要供应商所在生产国的相关法律，并评估现有供应商认证计划是否符合EUDR要求。；产出：供应商生产国法律风险评估报告、认证计划合规映射表",
+        "法务部｜2026-12-15：制定EUDR尽职调查声明提交标准操作流程（SOP），明确内部审批权限及系统申报责任人，确保在12月30日前具备申报能力。；产出：EUDR尽职调查声明提交SOP及内部授权矩阵"
+      ],
+      "watchItems": [
+        "2026-12-30：EUDR正式适用（enter into application）（自该日起，相关产品进入或离开欧盟市场必须提交尽职调查声明，未合规产品将被禁止交易。）",
+        "待定：成员国主管当局发布具体执法指南或处罚细则（明确违规处罚力度和执法尺度，直接影响企业的合规成本与法律风险评估。）",
+        "待定：EUDR存储库信息更新与完善进度（生产国法律和认证计划信息的完整度将决定企业尽职调查的效率和准确性。）"
       ]
     },
     {
