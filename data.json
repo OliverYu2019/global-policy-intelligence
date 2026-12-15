@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T11:45:45.974426+00:00",
-  "count": 140,
+  "generatedAt": "2026-12-15T17:47:44.759273+00:00",
+  "count": 142,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
-    "analysedThisRun": 3,
+    "analysedThisRun": 2,
     "reanalysedThisRun": 0,
-    "addedThisRun": 3,
+    "addedThisRun": 2,
     "pendingCount": 0
   },
   "errors": [
@@ -32,6 +32,230 @@
     }
   ],
   "items": [
+    {
+      "id": "deca7d77c2da7849",
+      "title": "Commission issues guidance on Single-Use Plastics rules",
+      "datePublished": "2026-12-15",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "废弃物",
+      "legalStatus": "动态",
+      "originalUrl": "https://environment.ec.europa.eu/news/commission-issues-guidance-single-use-plastics-rules-2026-12-15_en",
+      "linkVerified": true,
+      "contentHash": "a964498ce89dd380c0eb4bda097e45191273edfaab853df4e7042a646538589a",
+      "collectedAt": "2026-12-15T17:47:44.759273+00:00",
+      "oneLiner": "欧盟委员会发布一次性塑料指令回收含量规则实施手册，指导PET饮料瓶回收含量计算与报告。",
+      "eventType": "政策文件",
+      "impactLevel": "中",
+      "keyFacts": [
+        {
+          "fact": "欧盟委员会发布一次性塑料指令回收含量规则实施手册。",
+          "evidence": "The European Commission has published a manual for the practical implementation of the recycled content rules under the Single-Use Plastics Directive."
+        },
+        {
+          "fact": "手册由根特大学与委员会合作开发，不具法律约束力。",
+          "evidence": "The manual was developed by the University of Ghent, in collaboration with the Commission. It is not legally binding."
+        },
+        {
+          "fact": "实施决定2026/1425于2026年6月30日通过，2026年7月23日生效，首次规定化学回收塑料含量的质量平衡核算规则。",
+          "evidence": "The Commission adopted the Implementing Decision 2026/1425... on 30 June 2026. It entered into force on 23 July 2026, for the first time laying down mass balance accounting rules for chemically recycled plastic content."
+        },
+        {
+          "fact": "手册受众包括机械和化学回收商、瓶子生产商、灌装商和品牌、国家当局和验证机构。",
+          "evidence": "Addressed to all concerned stakeholders, including mechanical and chemical recyclers, bottle producers, fillers and brands, national authorities, and verification bodies"
+        }
+      ],
+      "professionalAnalysis": "本事件为欧盟委员会发布针对《一次性塑料指令》回收含量规则的实施手册。该手册不具法律约束力，旨在为回收商、PET饮料瓶生产商、灌装商及品牌方提供实操指导。其核心机制在于细化实施决定2026/1425（2026年7月23日生效）中关于回收含量计算、验证与报告的要求，首次引入化学回收塑料含量的质量平衡核算规则。当前属于已生效法规的配套指引发布阶段。与既有规则相比，手册填补了化学回收核算的实操空白，提供场景描述、记录模板与计算示例。主要不确定性在于，各成员国当局在验证和执法时是否完全采纳指南建议，仍需观察实际监管尺度。",
+      "plainLanguage": "欧盟发布了关于一次性塑料瓶回收含量规则的实操手册。虽然手册本身没有法律强制力，但它详细指导了企业如何计算、验证和报告PET饮料瓶中的回收塑料含量，特别是首次明确了化学回收塑料的质量平衡核算方法，帮助供应链上的回收商、生产商和品牌方合规。",
+      "companyImpact": {
+        "financial": "底层法规合规要求可能增加企业在回收材料采购、质量平衡核算及第三方验证方面的合规成本，但指南本身不产生直接财务影响。",
+        "compliance": "企业需遵循已生效的实施决定2026/1425进行回收含量计算与报告。本手册虽无强制约束力，但为企业履行法定计算、验证和报告义务提供了标准模板和实操路径，降低合规风险。",
+        "operations": "指导企业识别供应链角色，规范不同回收技术（机械与化学）的操作设置，要求建立相应的记录保存系统和内部核算流程。",
+        "supplyChain": "明确机械和化学回收商、瓶子生产商、灌装商和品牌在供应链中的具体责任与数据传递要求，推动供应链上下游在回收含量数据上的协同与追溯。",
+        "disclosure": "企业需按照实施决定要求报告回收塑料含量数据，手册提供的记录保存和检查表模板将直接影响企业ESG报告及监管披露的数据质量与一致性。",
+        "strategy": "推动企业评估并调整包装材料战略，特别是加速化学回收技术的应用与质量平衡核算体系的建立，以应对欧盟循环经济法案的长期要求。"
+      },
+      "affectedIndustries": [
+        "塑料包装制造",
+        "饮料生产",
+        "废弃物管理与回收",
+        "快消品"
+      ],
+      "affectedCompanyProfile": [
+        "在欧盟市场销售PET材质一次性塑料饮料瓶的品牌方与灌装商",
+        "从事机械或化学塑料回收的回收企业",
+        "一次性塑料饮料瓶生产商"
+      ],
+      "actions": [
+        "合规与法务部｜2027-03-31：研读实施手册及实施决定2026/1425，评估现有PET饮料瓶回收含量核算流程与法定要求的差距。；产出：合规差距分析报告及整改计划",
+        "供应链与采购部｜2027-06-30：根据手册指引，与机械和化学回收商对接，建立回收塑料含量数据传递与质量平衡核算机制。；产出：供应链数据协同协议及核算流程SOP",
+        "财务与ESG部｜2027-06-30：采用手册提供的记录保存和检查表模板，优化内部数据收集系统，准备第三方验证。；产出：内部数据记录台账及验证准备清单"
+      ],
+      "monitoring": [
+        {
+          "date": "待定",
+          "milestone": "成员国国家当局发布基于该手册的国内执法或验证指南",
+          "whyItMatters": "决定手册中的实操建议是否会被转化为具有强制力的本地监管要求。"
+        },
+        {
+          "date": "2026-07-23",
+          "milestone": "实施决定2026/1425生效",
+          "whyItMatters": "标志着PET饮料瓶回收含量计算、验证和报告（含化学回收质量平衡规则）的法定义务正式生效。"
+        }
+      ],
+      "analystJudgement": "分析师判断：本手册虽明确声明不具法律约束力，但作为欧盟官方背书的实操指南，实质上确立了监管预期。特别是针对化学回收的质量平衡核算，手册提供的计算示例极可能成为第三方验证机构和国家当局执法的“事实标准”。企业若偏离手册建议，将面临极高的合规解释成本。",
+      "confidence": "高",
+      "gaps": [
+        "实施决定2026/1425中规定的具体回收含量目标比例及达标时间节点",
+        "手册中质量平衡核算的具体计算公式与参数",
+        "各成员国转化或执行该指南的具体时间表"
+      ],
+      "sources": [
+        "https://environment.ec.europa.eu/news/commission-issues-guidance-single-use-plastics-rules-2026-12-15_en"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-15T17:47:44.759273+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：底层法规合规要求可能增加企业在回收材料采购、质量平衡核算及第三方验证方面的合规成本，但指南本身不产生直接财务影响。\n合规：企业需遵循已生效的实施决定2026/1425进行回收含量计算与报告。本手册虽无强制约束力，但为企业履行法定计算、验证和报告义务提供了标准模板和实操路径，降低合规风险。\n运营：指导企业识别供应链角色，规范不同回收技术（机械与化学）的操作设置，要求建立相应的记录保存系统和内部核算流程。\n供应链：明确机械和化学回收商、瓶子生产商、灌装商和品牌在供应链中的具体责任与数据传递要求，推动供应链上下游在回收含量数据上的协同与追溯。\n披露：企业需按照实施决定要求报告回收塑料含量数据，手册提供的记录保存和检查表模板将直接影响企业ESG报告及监管披露的数据质量与一致性。\n战略：推动企业评估并调整包装材料战略，特别是加速化学回收技术的应用与质量平衡核算体系的建立，以应对欧盟循环经济法案的长期要求。",
+      "industries": [
+        "塑料包装制造",
+        "饮料生产",
+        "废弃物管理与回收",
+        "快消品"
+      ],
+      "keyPoints": [
+        "欧盟委员会发布一次性塑料指令回收含量规则实施手册。",
+        "手册由根特大学与委员会合作开发，不具法律约束力。",
+        "实施决定2026/1425于2026年6月30日通过，2026年7月23日生效，首次规定化学回收塑料含量的质量平衡核算规则。",
+        "手册受众包括机械和化学回收商、瓶子生产商、灌装商和品牌、国家当局和验证机构。"
+      ],
+      "actionsLegacy": [
+        "合规与法务部｜2027-03-31：研读实施手册及实施决定2026/1425，评估现有PET饮料瓶回收含量核算流程与法定要求的差距。；产出：合规差距分析报告及整改计划",
+        "供应链与采购部｜2027-06-30：根据手册指引，与机械和化学回收商对接，建立回收塑料含量数据传递与质量平衡核算机制。；产出：供应链数据协同协议及核算流程SOP",
+        "财务与ESG部｜2027-06-30：采用手册提供的记录保存和检查表模板，优化内部数据收集系统，准备第三方验证。；产出：内部数据记录台账及验证准备清单"
+      ],
+      "watchItems": [
+        "待定：成员国国家当局发布基于该手册的国内执法或验证指南（决定手册中的实操建议是否会被转化为具有强制力的本地监管要求。）",
+        "2026-07-23：实施决定2026/1425生效（标志着PET饮料瓶回收含量计算、验证和报告（含化学回收质量平衡规则）的法定义务正式生效。）"
+      ]
+    },
+    {
+      "id": "7fd1233f758d4e15",
+      "title": "Commission adopts EU end-of-waste criteria for plastic waste",
+      "datePublished": "2026-12-15",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "废弃物",
+      "legalStatus": "即将生效",
+      "originalUrl": "https://environment.ec.europa.eu/news/commission-adopts-eu-end-waste-criteria-plastic-waste-2026-12-15_en",
+      "linkVerified": true,
+      "contentHash": "b3c13ec00ab73bfde9706fd66842c6b005a9e943b6a7987f53937625e68a176e",
+      "collectedAt": "2026-12-15T17:47:44.759273+00:00",
+      "oneLiner": "欧盟委员会通过塑料废弃物“废弃物终结”统一标准实施法规，明确回收塑料脱离废弃物身份的条件及生效时间。",
+      "eventType": "法规",
+      "impactLevel": "中高",
+      "keyFacts": [
+        {
+          "fact": "欧盟委员会通过塑料废弃物“废弃物终结”实施法规",
+          "evidence": "The European Commission today (15 Dec) adopted an Implementing Regulation laying down Union-wide end-of-waste criteria for plastic waste"
+        },
+        {
+          "fact": "法规在《欧盟官方公报》公布后第20天生效，公布后6个月的次月1日直接适用",
+          "evidence": "enter into force on the twentieth day following its publication... directly applicable... six months after its publication"
+        },
+        {
+          "fact": "回收塑料需满足输入废弃物、机械和溶剂基回收、质量及质量管理体系等要求方可脱离废弃物身份",
+          "evidence": "requirements relating to: Plastic waste to be used as input... Mechanical and solvent-based recycling... Quality... Quality management system"
+        },
+        {
+          "fact": "该法规是2025年12月《加速欧洲向循环经济转型》通讯的交付成果",
+          "evidence": "one of the deliverables of the Commission Communication... presented in December 2025"
+        }
+      ],
+      "professionalAnalysis": "法律性质：基于《废弃物框架指令》制定的欧盟实施法规，具有直接适用效力。当前阶段：已获欧盟委员会通过，待《欧盟官方公报》发布后生效。适用范围：全欧盟成员国，针对特定塑料废弃物的回收与再利用。核心机制：设定统一的“废弃物终结”标准，涵盖输入料、回收工艺（机械和溶剂基）、产品质量及质量管理体系，达标者不再被视为废弃物，可作为产品自由流通。与既有规则关系：落实2025年12月循环经济通讯及同日提出的《循环经济法案》目标，消除成员国各自为政的市场碎片化。主要不确定性：具体技术阈值、合规成本及成员国执法尺度在正式文本中尚未完全明确，需等待官方公报发布后的细则。",
+      "plainLanguage": "欧盟出台了统一规定，明确了塑料垃圾经过回收处理后，在什么条件下可以不再被当作“垃圾”，而是作为正常的“产品”在市场上买卖。这要求回收过程、产品质量和管理系统必须达标。该规定将在官方公布半年后全面执行，有助于降低企业的合规成本，促进回收塑料在欧盟各国的自由流通和投资。",
+      "companyImpact": {
+        "financial": "降低回收塑料合规与行政成本，提升二级原材料资产估值，可能增加回收基础设施的资本开支。",
+        "compliance": "需建立符合欧盟要求的质量管理体系，确保回收工艺（机械/溶剂基）和产品质量满足“废弃物终结”标准，面临合规审查。",
+        "operations": "调整塑料回收生产线和工艺流程，升级质量检测系统，确保产出符合统一标准。",
+        "supplyChain": "促进回收塑料作为二级原材料在欧盟单一市场的自由流动，降低跨境采购壁垒，优化原材料供应链。",
+        "disclosure": "需在ESG或年报中披露循环经济进展、回收塑料使用比例及合规情况，以响应《循环经济法案》要求。",
+        "strategy": "加速向循环经济转型，提升再生塑料业务的市场竞争力，扩大在欧盟单一市场的业务布局。"
+      },
+      "affectedIndustries": [
+        "塑料回收与处理",
+        "化工与新材料",
+        "包装",
+        "消费品制造"
+      ],
+      "affectedCompanyProfile": [
+        "在欧盟开展塑料回收业务的企业",
+        "使用再生塑料作为原材料的制造与包装企业",
+        "涉及跨境塑料废弃物或再生塑料贸易的企业"
+      ],
+      "actions": [
+        "法务与合规部｜法规生效后1个月内：获取并研读《欧盟官方公报》发布的实施法规正式文本，比对现有回收工艺与质量标准。；产出：法规差距分析报告及合规整改计划",
+        "生产与运营部｜法规全面适用前3个月：评估并升级机械或溶剂基回收生产线，建立或完善符合法规要求的质量管理体系。；产出：产线升级方案及质量管理体系认证文件",
+        "供应链与采购部｜法规全面适用前：审查现有再生塑料供应商资质，确保其满足“废弃物终结”标准，调整跨境采购合同条款。；产出：供应商合规审查报告及更新后的采购合同"
+      ],
+      "monitoring": [
+        {
+          "date": "待定",
+          "milestone": "《欧盟官方公报》发布实施法规",
+          "whyItMatters": "确定法规生效（发布后第20天）和全面适用（发布后6个月次月1日）的具体日历日期。"
+        },
+        {
+          "date": "待定",
+          "milestone": "欧盟委员会发布实施指南或技术细则",
+          "whyItMatters": "明确具体的质量阈值、测试方法和质量管理体系要求，指导企业落地合规。"
+        }
+      ],
+      "analystJudgement": "分析师判断：该法规通过统一“废弃物终结”标准，实质性消除了欧盟内部再生塑料市场的监管碎片化。对于在欧布局的港股化工、包装及消费品企业而言，短期内需承担质量体系升级的合规成本，但中长期将显著降低再生塑料的采购与跨境交易成本，提升供应链韧性。企业应提前锁定具备合规资质的再生塑料产能，以抢占循环经济政策红利。",
+      "confidence": "高",
+      "gaps": [
+        "实施法规的具体技术阈值和质量测试方法",
+        "质量管理体系的具体认证要求",
+        "法规正式文本在《欧盟官方公报》的具体发布日期"
+      ],
+      "sources": [
+        "https://environment.ec.europa.eu/news/commission-adopts-eu-end-waste-criteria-plastic-waste-2026-12-15_en"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-15T17:47:44.759273+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：降低回收塑料合规与行政成本，提升二级原材料资产估值，可能增加回收基础设施的资本开支。\n合规：需建立符合欧盟要求的质量管理体系，确保回收工艺（机械/溶剂基）和产品质量满足“废弃物终结”标准，面临合规审查。\n运营：调整塑料回收生产线和工艺流程，升级质量检测系统，确保产出符合统一标准。\n供应链：促进回收塑料作为二级原材料在欧盟单一市场的自由流动，降低跨境采购壁垒，优化原材料供应链。\n披露：需在ESG或年报中披露循环经济进展、回收塑料使用比例及合规情况，以响应《循环经济法案》要求。\n战略：加速向循环经济转型，提升再生塑料业务的市场竞争力，扩大在欧盟单一市场的业务布局。",
+      "industries": [
+        "塑料回收与处理",
+        "化工与新材料",
+        "包装",
+        "消费品制造"
+      ],
+      "keyPoints": [
+        "欧盟委员会通过塑料废弃物“废弃物终结”实施法规",
+        "法规在《欧盟官方公报》公布后第20天生效，公布后6个月的次月1日直接适用",
+        "回收塑料需满足输入废弃物、机械和溶剂基回收、质量及质量管理体系等要求方可脱离废弃物身份",
+        "该法规是2025年12月《加速欧洲向循环经济转型》通讯的交付成果"
+      ],
+      "actionsLegacy": [
+        "法务与合规部｜法规生效后1个月内：获取并研读《欧盟官方公报》发布的实施法规正式文本，比对现有回收工艺与质量标准。；产出：法规差距分析报告及合规整改计划",
+        "生产与运营部｜法规全面适用前3个月：评估并升级机械或溶剂基回收生产线，建立或完善符合法规要求的质量管理体系。；产出：产线升级方案及质量管理体系认证文件",
+        "供应链与采购部｜法规全面适用前：审查现有再生塑料供应商资质，确保其满足“废弃物终结”标准，调整跨境采购合同条款。；产出：供应商合规审查报告及更新后的采购合同"
+      ],
+      "watchItems": [
+        "待定：《欧盟官方公报》发布实施法规（确定法规生效（发布后第20天）和全面适用（发布后6个月次月1日）的具体日历日期。）",
+        "待定：欧盟委员会发布实施指南或技术细则（明确具体的质量阈值、测试方法和质量管理体系要求，指导企业落地合规。）"
+      ]
+    },
     {
       "id": "5148479ca04ecf9b",
       "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
