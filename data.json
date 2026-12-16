@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T17:47:44.759273+00:00",
-  "count": 142,
+  "generatedAt": "2026-12-16T10:41:41.043249+00:00",
+  "count": 143,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
-    "analysedThisRun": 2,
+    "analysedThisRun": 1,
     "reanalysedThisRun": 0,
-    "addedThisRun": 2,
+    "addedThisRun": 1,
     "pendingCount": 0
   },
   "errors": [
@@ -254,6 +254,127 @@
       "watchItems": [
         "待定：《欧盟官方公报》发布实施法规（确定法规生效（发布后第20天）和全面适用（发布后6个月次月1日）的具体日历日期。）",
         "待定：欧盟委员会发布实施指南或技术细则（明确具体的质量阈值、测试方法和质量管理体系要求，指导企业落地合规。）"
+      ]
+    },
+    {
+      "id": "fc0f0d5aced2421e",
+      "title": "Groundbreaking EU deforestation law to apply from end of year",
+      "datePublished": "2026-12-15",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "零毁林",
+      "legalStatus": "即将生效",
+      "originalUrl": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+      "linkVerified": true,
+      "contentHash": "c77476286514cd5232b65f1812bd1da7fea89aa22f6a4faf2ca8b7ea1b4a676f",
+      "collectedAt": "2026-12-16T10:41:41.043249+00:00",
+      "oneLiner": "欧盟《零毁林法规》将于12月30日起适用，要求相关大宗商品及衍生产品免于毁林并提交包含地理定位的尽职调查声明。",
+      "eventType": "法规",
+      "impactLevel": "高",
+      "keyFacts": [
+        {
+          "fact": "适用时间：12月30日起逐步适用。",
+          "evidence": "The EU Deforestation Regulation (EUDR) will gradually begin to apply from 30 December onwards."
+        },
+        {
+          "fact": "覆盖商品：牛、油棕、大豆、咖啡、可可、橡胶、木材及部分衍生产品。",
+          "evidence": "covers seven commodities... cattle, oil palm, soy, coffee, cocoa, rubber, and wood , and some products made from them."
+        },
+        {
+          "fact": "核心义务：需进行尽职调查，提交包含地块地理定位的数字声明或简化声明。",
+          "evidence": "requires businesses to exercise due diligence... including geolocation of plots of land"
+        },
+        {
+          "fact": "风险分级：系统按高、标准、低风险对国家分类，低风险国家适用简化尽职调查。",
+          "evidence": "classifies each country as high, standard, or low risk. Operators sourcing from low-risk countries will be able to benefit from simplified due diligence."
+        },
+        {
+          "fact": "系统状态：EUDR信息系统已上线运行。",
+          "evidence": "The system is already up and running."
+        }
+      ],
+      "professionalAnalysis": "法律/政策性质：欧盟旨在减少全球毁林和森林退化的强制性环境贸易法规。当前阶段：已发布并即将于12月30日全面适用，配套信息系统已上线。适用范围：涵盖牛、油棕、大豆等7类大宗商品及其衍生产品在欧盟市场的销售与出口。核心机制：实施基于国家风险分级的尽职调查制度，要求企业提供生产地块地理定位并提交合规声明。与既有规则关系：在现有环境合规基础上，首次将供应链上游的森林保护与地理空间数据直接挂钩。主要不确定性：各国风险分级结果的具体公布时间、地理定位数据的采集精度要求及跨国供应链数据互认机制尚待明确。",
+      "plainLanguage": "欧盟零毁林法规12月30日生效。以后在欧盟买卖牛、大豆、橡胶等7类产品，必须证明没破坏森林，还要提供产地坐标。国家按风险分级，低风险国家手续更简单。企业必须做尽职调查并在系统里提交声明。",
+      "companyImpact": {
+        "financial": "增加供应链合规成本（尽职调查、地理定位数据采集、系统对接），可能因供应商淘汰导致采购成本上升；违规面临罚款及市场禁入风险。",
+        "compliance": "必须建立并执行EUDR尽职调查体系，向EUDR信息系统提交包含地块地理定位的合规声明；需确保产品符合生产国当地法律。",
+        "operations": "需改造采购与供应链管理系统以集成地理空间数据；生产与采购流程需增加合规审查节点。",
+        "supplyChain": "需对上游供应商进行穿透式管理，获取生产地块精确地理坐标；可能需剔除高风险国家或无法提供数据的供应商，重塑供应链。",
+        "disclosure": "需在EUDR信息系统中提交数字声明或简化声明，相关尽职调查结果可能影响ESG报告中的供应链环境风险管理披露。",
+        "strategy": "影响相关大宗商品在欧盟市场的准入策略；促使企业向低风险国家转移采购或投资可持续农业项目以获取竞争优势。"
+      },
+      "affectedIndustries": [
+        "农业",
+        "食品饮料",
+        "木材与造纸",
+        "橡胶制品",
+        "家具制造",
+        "零售与贸易"
+      ],
+      "affectedCompanyProfile": [
+        "涉及牛、油棕、大豆、咖啡、可可、橡胶、木材及其衍生产品采购、销售或出口至欧盟的企业",
+        "拥有复杂跨国农产品或林产品供应链的跨国公司及贸易商"
+      ],
+      "actions": [
+        "供应链/采购部｜12月30日前：盘点涉及EUDR覆盖的7类大宗商品及衍生产品的供应商清单，启动供应商尽职调查。；产出：EUDR覆盖产品供应商清单及初步风险评估报告",
+        "合规/法务部｜12月30日前：建立EUDR尽职调查程序，确保能获取生产地块地理定位数据，并熟悉EUDR信息系统提交流程。；产出：EUDR合规操作手册及系统提交流程指南",
+        "IT/数字化部｜12月30日前：评估并升级供应链管理系统，以支持地理空间数据的收集、验证和存储。；产出：供应链系统地理定位数据集成方案"
+      ],
+      "monitoring": [
+        {
+          "date": "待定",
+          "milestone": "欧盟公布国家风险分级（高、标准、低）名单",
+          "whyItMatters": "直接决定企业从不同国家采购适用的尽职调查严格程度，影响供应链布局。"
+        },
+        {
+          "date": "12月30日",
+          "milestone": "EUDR法规正式适用，合规义务生效",
+          "whyItMatters": "未提交尽职调查声明的相关产品将被禁止进入或出口欧盟市场。"
+        }
+      ],
+      "analystJudgement": "分析师判断：EUDR实施将引发全球农林产品供应链洗牌。地理定位要求大幅提高合规门槛，缺乏数字化溯源能力的中小供应商将被迫退出欧盟市场。短期内企业合规成本显著上升，但长期看，提前布局低风险产区并实现供应链透明化的企业将获得显著竞争优势。",
+      "confidence": "高",
+      "gaps": [
+        "国家风险分级（高、标准、低）的具体名单及公布时间",
+        "地理定位数据的具体精度和格式要求",
+        "违规处罚的具体金额标准和执法尺度",
+        "简化声明的具体适用条件细则"
+      ],
+      "sources": [
+        "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-16T10:41:41.043249+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：增加供应链合规成本（尽职调查、地理定位数据采集、系统对接），可能因供应商淘汰导致采购成本上升；违规面临罚款及市场禁入风险。\n合规：必须建立并执行EUDR尽职调查体系，向EUDR信息系统提交包含地块地理定位的合规声明；需确保产品符合生产国当地法律。\n运营：需改造采购与供应链管理系统以集成地理空间数据；生产与采购流程需增加合规审查节点。\n供应链：需对上游供应商进行穿透式管理，获取生产地块精确地理坐标；可能需剔除高风险国家或无法提供数据的供应商，重塑供应链。\n披露：需在EUDR信息系统中提交数字声明或简化声明，相关尽职调查结果可能影响ESG报告中的供应链环境风险管理披露。\n战略：影响相关大宗商品在欧盟市场的准入策略；促使企业向低风险国家转移采购或投资可持续农业项目以获取竞争优势。",
+      "industries": [
+        "农业",
+        "食品饮料",
+        "木材与造纸",
+        "橡胶制品",
+        "家具制造",
+        "零售与贸易"
+      ],
+      "keyPoints": [
+        "适用时间：12月30日起逐步适用。",
+        "覆盖商品：牛、油棕、大豆、咖啡、可可、橡胶、木材及部分衍生产品。",
+        "核心义务：需进行尽职调查，提交包含地块地理定位的数字声明或简化声明。",
+        "风险分级：系统按高、标准、低风险对国家分类，低风险国家适用简化尽职调查。",
+        "系统状态：EUDR信息系统已上线运行。"
+      ],
+      "actionsLegacy": [
+        "供应链/采购部｜12月30日前：盘点涉及EUDR覆盖的7类大宗商品及衍生产品的供应商清单，启动供应商尽职调查。；产出：EUDR覆盖产品供应商清单及初步风险评估报告",
+        "合规/法务部｜12月30日前：建立EUDR尽职调查程序，确保能获取生产地块地理定位数据，并熟悉EUDR信息系统提交流程。；产出：EUDR合规操作手册及系统提交流程指南",
+        "IT/数字化部｜12月30日前：评估并升级供应链管理系统，以支持地理空间数据的收集、验证和存储。；产出：供应链系统地理定位数据集成方案"
+      ],
+      "watchItems": [
+        "待定：欧盟公布国家风险分级（高、标准、低）名单（直接决定企业从不同国家采购适用的尽职调查严格程度，影响供应链布局。）",
+        "12月30日：EUDR法规正式适用，合规义务生效（未提交尽职调查声明的相关产品将被禁止进入或出口欧盟市场。）"
       ]
     },
     {
