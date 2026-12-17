@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T10:41:41.043249+00:00",
-  "count": 143,
+  "generatedAt": "2026-12-17T04:01:34.871933+00:00",
+  "count": 147,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
-    "analysedThisRun": 1,
+    "analysedThisRun": 4,
     "reanalysedThisRun": 0,
-    "addedThisRun": 1,
-    "pendingCount": 0
+    "addedThisRun": 4,
+    "pendingCount": 2
   },
   "errors": [
     {
@@ -32,6 +32,230 @@
     }
   ],
   "items": [
+    {
+      "id": "761d30aed58fb5de",
+      "title": "关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知",
+      "datePublished": "2026-12-16",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "气候",
+      "legalStatus": "已通过/发布",
+      "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261216_1189609.html",
+      "linkVerified": true,
+      "contentHash": "a0bf4daf6741b6dbbd7580980ca64bc6a6bc047caca66bf7ad4be2208d57ea79",
+      "collectedAt": "2026-12-17T04:01:34.871933+00:00",
+      "oneLiner": "生态环境部与国家能源局联合发布中深层地热能水热型供暖CCER方法学，规范项目设计与减排量核算。",
+      "eventType": "政策文件",
+      "impactLevel": "中",
+      "keyFacts": [
+        {
+          "fact": "发布中深层地热能水热型供暖CCER方法学",
+          "evidence": "发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》"
+        },
+        {
+          "fact": "项目监测数据需与全国碳市场管理平台联网",
+          "evidence": "指导有关项目业主按照《方法学》等有关文件要求将项目监测数据与全国碳市场管理平台联网"
+        },
+        {
+          "fact": "省级、市级生态环境部门负责事中事后监管",
+          "evidence": "省级、设区的市级生态环境主管部门会同能源等主管部门，按职责分工对已登记的项目组织开展监督检查"
+        }
+      ],
+      "professionalAnalysis": "本政策文件属于全国温室气体自愿减排（CCER）交易市场的配套技术规范，当前阶段为已发布实施。适用范围明确限定于中深层地热能水热型供暖技术应用工程项目。核心机制在于为该类项目提供减排量核算、项目设计与审定的标准化方法学依据，使其具备申请CCER项目登记和减排量签发的技术基础。与既有规则的关系上，它是《温室气体自愿减排交易管理办法（试行）》的具体延伸，填补了地热能供暖领域的CCER方法学空白。主要不确定性在于方法学在实际应用中的基准线设定、额外性论证的严格程度，以及地方监管部门在数据联网和事中事后核查中的执行尺度，这将直接影响项目的开发成本与减排量产出预期。",
+      "plainLanguage": "国家正式发布了利用中深层地热能进行水热型供暖的CCER方法学。这意味着符合条件的地热供暖项目现在可以按照统一标准计算自己减少了多少温室气体排放，并申请CCER减排量去市场上交易赚钱。同时，项目数据必须联网公开，接受政府严格监管，确保减排量真实有效。",
+      "companyImpact": {
+        "financial": "为地热供暖项目开辟CCER减排量交易收入渠道，增加项目现金流与收益；但需承担方法学应用、数据联网及核查审定等合规成本。",
+        "compliance": "项目业主需对唯一性及材料真实性作出承诺；监测数据必须与全国碳市场管理平台联网并共享；需接受省市级生态环境与能源部门的监督检查。",
+        "operations": "供暖项目需升级或改造监测系统，确保数据能实时、准确联网；需建立内部数据管理与核查配合流程。",
+        "supplyChain": "要求地热供暖设备及监测系统供应商提供符合方法学要求的数据采集与传输支持。",
+        "disclosure": "项目监测数据需通过省级、市级生态环境部门官方网站向社会公开，增加企业环境与减排数据的透明度与披露要求。",
+        "strategy": "提升中深层地热能供暖项目的投资吸引力与商业可行性，促使能源企业加速布局地热供暖市场以获取碳资产收益。"
+      },
+      "affectedIndustries": [
+        "地热能开发",
+        "集中供暖",
+        "碳交易与碳咨询"
+      ],
+      "affectedCompanyProfile": [
+        "拥有中深层地热能水热型供暖项目的能源企业",
+        "从事地热供暖投资与运营的公司",
+        "提供碳资产开发与核查服务的机构"
+      ],
+      "actions": [
+        "项目开发/投资部门｜方法学发布后3个月内：评估现有或拟建中深层地热供暖项目是否符合新方法学的适用条件与额外性要求；产出：项目CCER开发可行性评估报告",
+        "IT与运营部门｜项目申请登记前：升级项目监测系统，确保监测数据能够与全国碳市场管理平台及省市级生态环境部门联网共享；产出：数据联网改造方案及测试报告",
+        "合规与法务部门｜持续：建立CCER项目数据真实性、完整性承诺机制及应对事中事后监管的内部审查流程；产出：CCER项目合规管理与数据质量控制手册"
+      ],
+      "monitoring": [
+        {
+          "date": "待定",
+          "milestone": "首批中深层地热供暖CCER项目登记与减排量签发",
+          "whyItMatters": "验证方法学在实际操作中的可行性及监管尺度，为后续项目规模化开发提供参考。"
+        },
+        {
+          "date": "待定",
+          "milestone": "省市级生态环境部门出台配套的数据联网与公开细则",
+          "whyItMatters": "明确数据共享的具体技术标准与公开范围，直接影响企业的系统改造成本与信息披露合规要求。"
+        }
+      ],
+      "analystJudgement": "分析师判断：该方法学的发布标志着CCER市场方法学体系向更多元化的清洁能源领域拓展。中深层地热供暖作为稳定的基荷清洁能源，其CCER化将显著提升项目收益率。但鉴于监管强调数据联网与事中事后严查，预计初期项目审定与核查将极为严格，企业需警惕因数据质量不达标导致的减排量核减风险，建议优先在监管环境较成熟的省份开展试点。",
+      "confidence": "高",
+      "gaps": [
+        "方法学具体的基准线设定与额外性论证要求",
+        "减排量核算的具体公式与参数缺省值",
+        "数据联网的具体技术标准与接口规范",
+        "CCER减排量在当前市场的预期交易价格"
+      ],
+      "sources": [
+        "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261216_1189609.html"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-17T04:01:34.871933+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：为地热供暖项目开辟CCER减排量交易收入渠道，增加项目现金流与收益；但需承担方法学应用、数据联网及核查审定等合规成本。\n合规：项目业主需对唯一性及材料真实性作出承诺；监测数据必须与全国碳市场管理平台联网并共享；需接受省市级生态环境与能源部门的监督检查。\n运营：供暖项目需升级或改造监测系统，确保数据能实时、准确联网；需建立内部数据管理与核查配合流程。\n供应链：要求地热供暖设备及监测系统供应商提供符合方法学要求的数据采集与传输支持。\n披露：项目监测数据需通过省级、市级生态环境部门官方网站向社会公开，增加企业环境与减排数据的透明度与披露要求。\n战略：提升中深层地热能供暖项目的投资吸引力与商业可行性，促使能源企业加速布局地热供暖市场以获取碳资产收益。",
+      "industries": [
+        "地热能开发",
+        "集中供暖",
+        "碳交易与碳咨询"
+      ],
+      "keyPoints": [
+        "发布中深层地热能水热型供暖CCER方法学",
+        "项目监测数据需与全国碳市场管理平台联网",
+        "省级、市级生态环境部门负责事中事后监管"
+      ],
+      "actionsLegacy": [
+        "项目开发/投资部门｜方法学发布后3个月内：评估现有或拟建中深层地热供暖项目是否符合新方法学的适用条件与额外性要求；产出：项目CCER开发可行性评估报告",
+        "IT与运营部门｜项目申请登记前：升级项目监测系统，确保监测数据能够与全国碳市场管理平台及省市级生态环境部门联网共享；产出：数据联网改造方案及测试报告",
+        "合规与法务部门｜持续：建立CCER项目数据真实性、完整性承诺机制及应对事中事后监管的内部审查流程；产出：CCER项目合规管理与数据质量控制手册"
+      ],
+      "watchItems": [
+        "待定：首批中深层地热供暖CCER项目登记与减排量签发（验证方法学在实际操作中的可行性及监管尺度，为后续项目规模化开发提供参考。）",
+        "待定：省市级生态环境部门出台配套的数据联网与公开细则（明确数据共享的具体技术标准与公开范围，直接影响企业的系统改造成本与信息披露合规要求。）"
+      ]
+    },
+    {
+      "id": "152b49c8c8b0e1ec",
+      "title": "New ship recycling list includes first non-OECD facilities",
+      "datePublished": "2026-12-16",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "废弃物",
+      "legalStatus": "已通过/发布",
+      "originalUrl": "https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en",
+      "linkVerified": true,
+      "contentHash": "771e1d89ad68514016dd94108145de8bbc8473c8baf3c96b5408d64cd32134f0",
+      "collectedAt": "2026-12-17T04:01:34.871933+00:00",
+      "oneLiner": "For the first time, the updated European List includes two installations in India.",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "The forecast ship recycling demand for the next ten years includes peaks of more than 200 EU-flagged large vessels reaching the end of their life ever",
+          "evidence": "The forecast ship recycling demand for the next ten years includes pea"
+        },
+        {
+          "fact": "European shipowners own around 30% of the world's fleet by tonnage.",
+          "evidence": "European shipowners own around 30% of the world's fleet by tonnage."
+        },
+        {
+          "fact": "To be listed, any recycling facility, regardless of its location, must meet safety and environmental requirements.",
+          "evidence": "To be listed, any recycling facility, regardless of its location, must"
+        },
+        {
+          "fact": "Ship recycling facilities located outside the EU that intend to recycle ships flying a Member State flag must apply to the Commission for listing.",
+          "evidence": "Ship recycling facilities located outside the EU that intend to recycl"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-17T04:01:34.871933+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "The forecast ship recycling demand for the next ten years includes peaks of more than 200 EU-flagged large vessels reaching the end of their life ever",
+        "European shipowners own around 30% of the world's fleet by tonnage.",
+        "To be listed, any recycling facility, regardless of its location, must meet safety and environmental requirements.",
+        "Ship recycling facilities located outside the EU that intend to recycle ships flying a Member State flag must apply to the Commission for listing."
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
+      "id": "7ab02f82318237bd",
+      "title": "EU and India sign new Partnership Platform for Climate Support",
+      "datePublished": "2026-12-16",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会气候行动总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "气候",
+      "legalStatus": "动态",
+      "originalUrl": "https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en",
+      "linkVerified": true,
+      "contentHash": "b20d8f98bc4d077811ef11c6bdb921cd5d8cddd8c7a93b3aafee27bba708e16d",
+      "collectedAt": "2026-12-17T04:01:34.871933+00:00",
+      "oneLiner": "Today, Commissioner for Climate, Net Zero and Clean Growth Wopke Hoekstra and India’s Minister of Commerce and Industry Piyush Goyal signed a Memorandum of Understanding to establish a new EU-India Partnership Platform for Climate Support.",
+      "eventType": "其他",
+      "keyFacts": [],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-17T04:01:34.871933+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
     {
       "id": "deca7d77c2da7849",
       "title": "Commission issues guidance on Single-Use Plastics rules",
@@ -1829,6 +2053,116 @@
       "watchItems": [
         "2026年12月8日-10日：2026年联合国水事会议及欧盟水展馆活动（会议将发布具体承诺、NBS孵化器运作机制及“100方”宣言进展，决定后续国际水项目的资金与政策导向。）",
         "待定：欧盟Global Gateway水基础设施投资项目落地（明确欧盟对全球可持续水基础设施的实际资金支持规模与招标要求。）"
+      ]
+    },
+    {
+      "id": "d3aa594604a4a70b",
+      "title": "关于发布国家生态环境标准《大气挥发性有机物高值区卫星遥感识别技术指南》《扬尘源遥感监测技术规范》的公告",
+      "datePublished": "2026-12-07",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "大气污染物",
+      "legalStatus": "已通过/发布",
+      "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202612/t20261216_1189611.html",
+      "linkVerified": true,
+      "contentHash": "1cfe51daeb436e7594411caf5080105395d15d9bfde726b952d20c146fee0f9c",
+      "collectedAt": "2026-12-17T04:01:34.871933+00:00",
+      "oneLiner": "生态环境部发布两项国家生态环境标准，利用卫星遥感技术识别VOCs高值区及监测扬尘源，以完善非现场执法体系。",
+      "eventType": "政策文件",
+      "impactLevel": "中",
+      "keyFacts": [
+        {
+          "fact": "生态环境部发布《大气挥发性有机物高值区卫星遥感识别技术指南》（HJ 1500-2026）。",
+          "evidence": "现批准《大气挥发性有机物高值区卫星遥感识别技术指南》（HJ 1500-2026）...为国家生态环境标准，并予发布。"
+        },
+        {
+          "fact": "生态环境部发布《扬尘源遥感监测技术规范》（HJ 1501-2026）。",
+          "evidence": "现批准...《扬尘源遥感监测技术规范》（HJ 1501-2026）为国家生态环境标准，并予发布。"
+        },
+        {
+          "fact": "标准发布目的是规范大气领域环境问题线索识别，完善非现场执法技术体系。",
+          "evidence": "为贯彻《中华人民共和国生态环境法典》，规范大气领域环境问题线索识别，进一步完善非现场执法技术体系。"
+        },
+        {
+          "fact": "标准生成/发布日期为2026年12月7日。",
+          "evidence": "生成日期 2026-12-07"
+        }
+      ],
+      "professionalAnalysis": "本次发布的两项国家生态环境标准（HJ 1500-2026和HJ 1501-2026）属于生态环境领域的技术规范与指南，旨在落实《生态环境法典》要求。当前阶段为已发布，具体生效日期原文未披露。适用范围涵盖大气挥发性有机物（VOCs）高值区识别与扬尘源监测，核心机制是引入卫星遥感技术进行非现场执法线索识别。这与既有规则的关系在于，它是对传统现场执法的补充，通过“非现场执法技术体系”提升精准科学依法治污能力。主要不确定性在于遥感数据的具体精度要求、地方生态环境部门如何将其转化为实际执法行动，以及企业如何配合遥感监测进行地面核查与整改。",
+      "plainLanguage": "生态环境部出台了两项新的环保技术标准，教环保部门怎么用卫星遥感技术从太空“看”哪里挥发性有机物超标、哪里有扬尘。这主要是为了帮环保部门更精准地找污染线索，不用全靠人去现场盯，实现“非现场执法”。",
+      "companyImpact": {
+        "financial": "原文未披露具体财务影响，但企业可能需增加环保合规支出，如升级防尘设施或VOCs治理设备以应对遥感监测发现的线索。",
+        "compliance": "企业面临更严格的非现场监管，需确保VOCs排放和扬尘控制符合标准，避免因遥感线索被立案调查或处罚。",
+        "operations": "生产现场需加强无组织排放管理，特别是涉VOCs工序和施工/物料堆场扬尘控制，以应对卫星遥感的高频次监测。",
+        "supplyChain": "原文未披露，不构成直接影响。",
+        "disclosure": "若因遥感监测被执法，可能触发环境处罚或整改的临时公告及ESG报告中的合规披露。",
+        "strategy": "原文未披露，不构成直接影响。"
+      },
+      "affectedIndustries": [
+        "石油化工",
+        "表面涂装",
+        "包装印刷",
+        "建筑施工",
+        "建材生产",
+        "采矿与采石"
+      ],
+      "affectedCompanyProfile": [
+        "涉及VOCs排放的化工、涂装、印刷企业",
+        "涉及大面积土方作业、物料堆存的建筑施工与建材企业",
+        "位于大气污染防治重点区域的企业"
+      ],
+      "actions": [
+        "EHS/环保合规部｜标准正式实施前：获取并研读HJ 1500-2026和HJ 1501-2026两项标准全文，评估现有VOCs无组织排放和扬尘控制措施是否满足遥感监测下的合规要求。；产出：标准解读报告及合规差距分析",
+        "生产/工程运营部｜标准正式实施后1个月内：针对厂区VOCs高值风险点和扬尘源进行内部排查，升级密闭收集、抑尘降尘等硬件设施，消除卫星遥感易识别的污染特征。；产出：厂区VOCs及扬尘隐患整改方案与执行记录",
+        "法务/合规部｜持续：建立非现场执法应对机制，制定针对生态环境部门基于遥感线索下发的核查通知的应急响应与沟通流程。；产出：非现场环保执法应急响应预案"
+      ],
+      "monitoring": [
+        {
+          "date": "待定",
+          "milestone": "两项标准的具体实施日期及地方生态环境部门的配套执法细则出台",
+          "whyItMatters": "明确标准何时正式作为执法依据，以及地方如何结合遥感数据开展现场核查，直接决定企业的合规准备时间窗口。"
+        }
+      ],
+      "analystJudgement": "分析师判断：此次发布标志着中国生态环境执法正式迈入“天地一体化”的非现场监管新阶段。卫星遥感技术的引入将大幅降低环保部门的巡查成本，同时提高对VOCs无组织排放和扬尘污染的发现率。企业传统的“应付检查”模式将失效，必须将环保管理从“被动迎检”转向“日常无死角管控”，否则极易因遥感影像异常而触发执法风险。",
+      "confidence": "高",
+      "gaps": [
+        "两项标准的具体生效日期",
+        "遥感监测数据的具体分辨率与识别精度阈值",
+        "地方生态环境部门基于遥感线索开展现场执法的具体程序与裁量基准"
+      ],
+      "sources": [
+        "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202612/t20261216_1189611.html"
+      ],
+      "analysisMethod": "AI逐条独立分析",
+      "analysisModel": "qwen3.7-plus",
+      "analysisAt": "2026-12-17T04:01:34.871933+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "analysisStatus": "complete",
+      "hkImpact": "财务：原文未披露具体财务影响，但企业可能需增加环保合规支出，如升级防尘设施或VOCs治理设备以应对遥感监测发现的线索。\n合规：企业面临更严格的非现场监管，需确保VOCs排放和扬尘控制符合标准，避免因遥感线索被立案调查或处罚。\n运营：生产现场需加强无组织排放管理，特别是涉VOCs工序和施工/物料堆场扬尘控制，以应对卫星遥感的高频次监测。\n供应链：原文未披露，不构成直接影响。\n披露：若因遥感监测被执法，可能触发环境处罚或整改的临时公告及ESG报告中的合规披露。\n战略：原文未披露，不构成直接影响。",
+      "industries": [
+        "石油化工",
+        "表面涂装",
+        "包装印刷",
+        "建筑施工",
+        "建材生产",
+        "采矿与采石"
+      ],
+      "keyPoints": [
+        "生态环境部发布《大气挥发性有机物高值区卫星遥感识别技术指南》（HJ 1500-2026）。",
+        "生态环境部发布《扬尘源遥感监测技术规范》（HJ 1501-2026）。",
+        "标准发布目的是规范大气领域环境问题线索识别，完善非现场执法技术体系。",
+        "标准生成/发布日期为2026年12月7日。"
+      ],
+      "actionsLegacy": [
+        "EHS/环保合规部｜标准正式实施前：获取并研读HJ 1500-2026和HJ 1501-2026两项标准全文，评估现有VOCs无组织排放和扬尘控制措施是否满足遥感监测下的合规要求。；产出：标准解读报告及合规差距分析",
+        "生产/工程运营部｜标准正式实施后1个月内：针对厂区VOCs高值风险点和扬尘源进行内部排查，升级密闭收集、抑尘降尘等硬件设施，消除卫星遥感易识别的污染特征。；产出：厂区VOCs及扬尘隐患整改方案与执行记录",
+        "法务/合规部｜持续：建立非现场执法应对机制，制定针对生态环境部门基于遥感线索下发的核查通知的应急响应与沟通流程。；产出：非现场环保执法应急响应预案"
+      ],
+      "watchItems": [
+        "待定：两项标准的具体实施日期及地方生态环境部门的配套执法细则出台（明确标准何时正式作为执法依据，以及地方如何结合遥感数据开展现场核查，直接决定企业的合规准备时间窗口。）"
       ]
     },
     {
