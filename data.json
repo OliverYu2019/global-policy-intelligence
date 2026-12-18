@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T04:01:34.871933+00:00",
-  "count": 147,
+  "generatedAt": "2026-12-18T03:24:13.810415+00:00",
+  "count": 149,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
     "analysedThisRun": 4,
-    "reanalysedThisRun": 0,
-    "addedThisRun": 4,
-    "pendingCount": 2
+    "reanalysedThisRun": 2,
+    "addedThisRun": 2,
+    "pendingCount": 4
   },
   "errors": [
     {
@@ -32,6 +32,66 @@
     }
   ],
   "items": [
+    {
+      "id": "833f5331a124860e",
+      "title": "Commission presents Council with landmark EU-Australia trade agreement",
+      "datePublished": "2026-12-17",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会贸易总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "供应链安全",
+      "legalStatus": "征求意见/提案",
+      "originalUrl": "https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en",
+      "linkVerified": true,
+      "contentHash": "6d25d95bc10413e416baf2359f44a62993075e8226e11e7f7fba653c922e038f",
+      "collectedAt": "2026-12-18T03:24:13.810415+00:00",
+      "oneLiner": "Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "5%) motor vehicles (47.",
+          "evidence": "5%) motor vehicles (47."
+        },
+        {
+          "fact": "4%), and chemicals (29.",
+          "evidence": "4%), and chemicals (29."
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-18T03:24:13.810415+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "5%) motor vehicles (47.",
+        "4%), and chemicals (29."
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
     {
       "id": "761d30aed58fb5de",
       "title": "关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知",
@@ -152,7 +212,8 @@
       "originalUrl": "https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en",
       "linkVerified": true,
       "contentHash": "771e1d89ad68514016dd94108145de8bbc8473c8baf3c96b5408d64cd32134f0",
-      "collectedAt": "2026-12-17T04:01:34.871933+00:00",
+      "collectedAt": "2026-12-18T03:24:13.810415+00:00",
+      "pinned": false,
       "oneLiner": "For the first time, the updated European List includes two installations in India.",
       "eventType": "其他",
       "keyFacts": [
@@ -194,7 +255,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-17T04:01:34.871933+00:00",
+      "analysisAt": "2026-12-18T03:24:13.810415+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -222,7 +283,8 @@
       "originalUrl": "https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en",
       "linkVerified": true,
       "contentHash": "b20d8f98bc4d077811ef11c6bdb921cd5d8cddd8c7a93b3aafee27bba708e16d",
-      "collectedAt": "2026-12-17T04:01:34.871933+00:00",
+      "collectedAt": "2026-12-18T03:24:13.810415+00:00",
+      "pinned": false,
       "oneLiner": "Today, Commissioner for Climate, Net Zero and Clean Growth Wopke Hoekstra and India’s Minister of Commerce and Industry Piyush Goyal signed a Memorandum of Understanding to establish a new EU-India Partnership Platform for Climate Support.",
       "eventType": "其他",
       "keyFacts": [],
@@ -247,12 +309,67 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-17T04:01:34.871933+00:00",
+      "analysisAt": "2026-12-18T03:24:13.810415+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
       "industries": [],
       "keyPoints": [],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
+      "id": "e7540eea35a8df86",
+      "title": "一图读懂 | 温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）",
+      "datePublished": "2026-12-16",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "气候",
+      "legalStatus": "动态",
+      "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261216_1189617.shtml",
+      "linkVerified": true,
+      "contentHash": "9205b72bb0dd20b2d6c5bd49ad9b8e823e3791e58593803c25cc993f825c34a3",
+      "collectedAt": "2026-12-18T03:24:13.810415+00:00",
+      "oneLiner": "中华人民共和国生态环境部",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "相关链接： 关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号",
+          "evidence": "相关链接： 关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知\n版权所有：中"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-18T03:24:13.810415+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "相关链接： 关于发布《温室气体自愿减排项目方法学 中深层地热能水热型供暖技术应用工程（CCER—01—005—V01）》的通知\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号"
+      ],
       "actionsLegacy": [],
       "watchItems": []
     },
