@@ -1,55 +1,15 @@
 {
-  "generatedAt": "2026-12-21T03:20:39.926923+00:00",
-  "count": 152,
+  "generatedAt": "2026-12-22T04:58:28.193992+00:00",
+  "count": 153,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
-    "analysedThisRun": 7,
+    "analysedThisRun": 8,
     "reanalysedThisRun": 7,
-    "addedThisRun": 0,
-    "pendingCount": 7
+    "addedThisRun": 1,
+    "pendingCount": 8
   },
   "errors": [
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20241212_HKFRS_S1_S2: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20241212_HKFRS_S1_S2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20240711_Best-CG-and-ESG-Awards_2024 (Caused by ConnectTimeoutError(<HTT"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231129_BCGESGA2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231129_BCGESGA2023 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hkicpa.or"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231114_ESG-Assurance-Research-2023 (Caused by ConnectTimeoutError(<HTT"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022 (Caused by ConnectTim"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement (Caused by ConnectT"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hki"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Accountants-taking-on-climate-change (Caused by ConnectTimeoutError(<HTT"
-    },
     {
       "source": "欧盟理事会",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/",
@@ -86,7 +46,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261218_1190127.shtml",
       "linkVerified": true,
       "contentHash": "0329ed5b0d0ff6b31548a770cebb214f824582fd0d0aff69a14ce8110ad14b5a",
-      "collectedAt": "2026-12-21T03:20:39.926923+00:00",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -117,7 +77,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-21T03:20:39.926923+00:00",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -142,7 +102,7 @@
       "originalUrl": "https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en",
       "linkVerified": true,
       "contentHash": "003a70fe4dadc6c6660ace9f2b12fa508f2eff97c1884f281f249f3baf71c3ab",
-      "collectedAt": "2026-12-21T03:20:39.926923+00:00",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
       "pinned": false,
       "oneLiner": "The deadline for contributions is 14 January 2027.",
       "eventType": "其他",
@@ -189,7 +149,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-21T03:20:39.926923+00:00",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -218,7 +178,7 @@
       "originalUrl": "https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en",
       "linkVerified": true,
       "contentHash": "6d25d95bc10413e416baf2359f44a62993075e8226e11e7f7fba653c922e038f",
-      "collectedAt": "2026-12-21T03:20:39.926923+00:00",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
       "pinned": false,
       "oneLiner": "Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).",
       "eventType": "其他",
@@ -253,7 +213,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-21T03:20:39.926923+00:00",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -385,7 +345,7 @@
       "originalUrl": "https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en",
       "linkVerified": true,
       "contentHash": "771e1d89ad68514016dd94108145de8bbc8473c8baf3c96b5408d64cd32134f0",
-      "collectedAt": "2026-12-21T03:20:39.926923+00:00",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
       "pinned": false,
       "oneLiner": "For the first time, the updated European List includes two installations in India.",
       "eventType": "其他",
@@ -428,7 +388,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-21T03:20:39.926923+00:00",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -456,7 +416,7 @@
       "originalUrl": "https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en",
       "linkVerified": true,
       "contentHash": "b20d8f98bc4d077811ef11c6bdb921cd5d8cddd8c7a93b3aafee27bba708e16d",
-      "collectedAt": "2026-12-21T03:20:39.926923+00:00",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
       "pinned": false,
       "oneLiner": "Today, Commissioner for Climate, Net Zero and Clean Growth Wopke Hoekstra and India’s Minister of Commerce and Industry Piyush Goyal signed a Memorandum of Understanding to establish a new EU-India Partnership Platform for Climate Support.",
       "eventType": "其他",
@@ -482,7 +442,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-21T03:20:39.926923+00:00",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -505,7 +465,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261216_1189617.shtml",
       "linkVerified": true,
       "contentHash": "9205b72bb0dd20b2d6c5bd49ad9b8e823e3791e58593803c25cc993f825c34a3",
-      "collectedAt": "2026-12-21T03:20:39.926923+00:00",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -536,7 +496,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-21T03:20:39.926923+00:00",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -1007,7 +967,7 @@
       "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202612/t20261218_1190132.html",
       "linkVerified": true,
       "contentHash": "af73ad83df7605544dd6caf312678ec2c777d54c12dee380e7ba6f8a0adc661a",
-      "collectedAt": "2026-12-21T03:20:39.926923+00:00",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -1042,7 +1002,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-21T03:20:39.926923+00:00",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -2516,6 +2476,71 @@
       "watchItems": [
         "待定：两项标准的具体实施日期及地方生态环境部门的配套执法细则出台（明确标准何时正式作为执法依据，以及地方如何结合遥感数据开展现场核查，直接决定企业的合规准备时间窗口。）"
       ]
+    },
+    {
+      "id": "913dbca5886b59e7",
+      "title": "The first Zero Pollution Forum at a glance",
+      "datePublished": "2026-12-07",
+      "jurisdiction": "欧盟",
+      "authority": "欧盟委员会环境总司",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "废弃物",
+      "legalStatus": "动态",
+      "originalUrl": "https://ec.europa.eu/newsroom/env/items/972210/en",
+      "linkVerified": true,
+      "contentHash": "2932b47be188853bae90d9dde649fc200fda38308bcf1adc49d8850a4d8ed254",
+      "collectedAt": "2026-12-22T04:58:28.193992+00:00",
+      "oneLiner": "已收录原文，独立专业分析待生成。",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "Over the course of the day, 46 speakers and moderators took the floor in plenary debates and six breakout sessions.",
+          "evidence": "Over the course of the day, 46 speakers and moderators took the floor "
+        },
+        {
+          "fact": "She also launched the 2029 edition of the European Green Capital and European Green Leaf Awards .",
+          "evidence": "She also launched the 2029 edition of the European Green Capital and E"
+        },
+        {
+          "fact": "She called for effective enforcement, faster deployment of innovative solutions and stronger application of the polluter pays principle.",
+          "evidence": "She called for effective enforcement, faster deployment of innovative "
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-22T04:58:28.193992+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "Over the course of the day, 46 speakers and moderators took the floor in plenary debates and six breakout sessions.",
+        "She also launched the 2029 edition of the European Green Capital and European Green Leaf Awards .",
+        "She called for effective enforcement, faster deployment of innovative solutions and stronger application of the polluter pays principle."
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
     },
     {
       "id": "c8b7f4f7feda0413",
