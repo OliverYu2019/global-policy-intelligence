@@ -1,24 +1,19 @@
 {
-  "generatedAt": "2026-12-27T03:40:06.273981+00:00",
-  "count": 160,
+  "generatedAt": "2026-12-28T04:02:03.265209+00:00",
+  "count": 161,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
     "analysedThisRun": 8,
     "reanalysedThisRun": 8,
     "addedThisRun": 1,
-    "pendingCount": 15
+    "pendingCount": 16
   },
   "errors": [
     {
       "source": "香港会计师公会",
       "url": "https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/06_New-and-major-stds/hkfrs18/1navig18.pdf?la=en&hash=55ECF423C6A76FABBA8CD47676EACA8E",
       "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/06_New-and-major-stds/hkfrs18/1navig18.pdf?la=en&hash=55ECF423C6A76FABBA8CD47676EACA8E: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /-"
-    },
-    {
-      "source": "香港会计师公会",
-      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023",
-      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231114_ESG-Assurance-Research-2023 (Caused by ConnectTimeoutError(<HTT"
     },
     {
       "source": "香港会计师公会",
@@ -63,6 +58,75 @@
   ],
   "items": [
     {
+      "id": "92bd044d41db3259",
+      "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+      "datePublished": "2026-12-28",
+      "jurisdiction": "中国",
+      "authority": "商务部",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "供应链安全",
+      "legalStatus": "已通过/发布",
+      "originalUrl": "https://www.mofcom.gov.cn/zcjd/dwmy/art/2026/art_2d862b31d7bd4d5b9aa69e78c4a9cb92.html",
+      "linkVerified": true,
+      "contentHash": "af54ab1e44cc4c1a181c7f50499faeda6411ebda7133e84bc9930ee2b17f0f5d",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
+      "oneLiner": "已收录原文，独立专业分析待生成。",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "来源：商务部新闻办公室 类型：原创 分类：新闻 2026-12-24 09:08\n12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。",
+          "evidence": "来源：商务部新闻办公室 类型：原创 分类：新闻 2026-12-24 09:08\n12月24日，中国商务部发布《2026年美国履行世贸组织规"
+        },
+        {
+          "fact": "2023年以来，中方基于美国履行世贸组织规则义务的客观情况，连续发布美国履行世贸组织规则义务情况年度报告，表达对美国破坏多边贸易体制、实施贸易霸凌、操纵产业政策双重标准、扰乱全球产业链供应链等政策措施的关切。",
+          "evidence": "2023年以来，中方基于美国履行世贸组织规则义务的客观情况，连续发布美国履行世贸组织规则义务情况年度报告，表达对美国破坏多边贸易体制、实施贸"
+        },
+        {
+          "fact": "基于上述情况，商务部发布2026年报告，继续表达对美国相关政策措施的严重关切。",
+          "evidence": "基于上述情况，商务部发布2026年报告，继续表达对美国相关政策措施的严重关切。"
+        },
+        {
+          "fact": "中方希望通过2026年报告的发布，敦促美方切实纠正错误做法，遵守世贸组织规则，履行成员应尽义务，与包括中国在内的其他成员一道，共同维护多边贸易体制，推动世贸组织改革，营造稳定的全球贸易和投资环境，维护全球产业链供应链畅通。",
+          "evidence": "中方希望通过2026年报告的发布，敦促美方切实纠正错误做法，遵守世贸组织规则，履行成员应尽义务，与包括中国在内的其他成员一道，共同维护多边贸"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "来源：商务部新闻办公室 类型：原创 分类：新闻 2026-12-24 09:08\n12月24日，中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。",
+        "2023年以来，中方基于美国履行世贸组织规则义务的客观情况，连续发布美国履行世贸组织规则义务情况年度报告，表达对美国破坏多边贸易体制、实施贸易霸凌、操纵产业政策双重标准、扰乱全球产业链供应链等政策措施的关切。",
+        "基于上述情况，商务部发布2026年报告，继续表达对美国相关政策措施的严重关切。",
+        "中方希望通过2026年报告的发布，敦促美方切实纠正错误做法，遵守世贸组织规则，履行成员应尽义务，与包括中国在内的其他成员一道，共同维护多边贸易体制，推动世贸组织改革，营造稳定的全球贸易和投资环境，维护全球产业链供应链畅通。"
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
       "id": "33223eef4b8260a0",
       "title": "专家解读 | 治理县城黑臭水体，夯实美丽中国建设基础",
       "datePublished": "2026-12-26",
@@ -76,7 +140,8 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261226_1192207.shtml",
       "linkVerified": true,
       "contentHash": "e0da09ac26e005b7e08d5684d7537cf70323fb9568482055f1fd1857c88ae476",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
+      "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
       "keyFacts": [
@@ -102,12 +167,13 @@
       "analystJudgement": "待分析",
       "confidence": "低",
       "gaps": [
-        "Reached MAX_ANALYSIS_PER_RUN"
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
       "industries": [],
       "keyPoints": [
@@ -130,7 +196,7 @@
       "originalUrl": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_4adf0d33e14749a687bc34ed1fd5025e.html",
       "linkVerified": true,
       "contentHash": "174ea8aef3609b14d17a7ae1a285f4b13ba67771963920601b7cb4d1c32dc684",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
       "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
@@ -169,7 +235,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -196,7 +262,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261225_1192194.shtml",
       "linkVerified": true,
       "contentHash": "5758b39c0caf696e168a15b6f6d60cf68e25ae88981a750a994ff0366d0e2fb7",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -227,7 +293,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -252,7 +318,7 @@
       "originalUrl": "https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en",
       "linkVerified": true,
       "contentHash": "dee9390bdf1deed82897d540ed54c0ec0bfc7d9e6ddc3f94a9b765a19e491bb7",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
       "pinned": false,
       "oneLiner": "The Regulation suspending the obligation under the Packaging and Packaging Waste Regulation (PPWR) for certain EU producers to appoint an authorised representative in other Member States was published today.",
       "eventType": "其他",
@@ -287,7 +353,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -313,7 +379,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191969.shtml",
       "linkVerified": true,
       "contentHash": "a23a1c8ec9e71b9d2fda3f16fd70886ed2dad57b3c300b8dabaa65c4564e6926",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -344,7 +410,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -369,7 +435,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191963.shtml",
       "linkVerified": true,
       "contentHash": "37e84a8d6998a459066000605ebba066b1605ef6de95fc3e3dc50eb7738d46e4",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -400,7 +466,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -425,7 +491,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261218_1190127.shtml",
       "linkVerified": true,
       "contentHash": "0329ed5b0d0ff6b31548a770cebb214f824582fd0d0aff69a14ce8110ad14b5a",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -456,7 +522,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -481,7 +547,7 @@
       "originalUrl": "https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en",
       "linkVerified": true,
       "contentHash": "003a70fe4dadc6c6660ace9f2b12fa508f2eff97c1884f281f249f3baf71c3ab",
-      "collectedAt": "2026-12-27T03:40:06.273981+00:00",
+      "collectedAt": "2026-12-28T04:02:03.265209+00:00",
       "pinned": false,
       "oneLiner": "The deadline for contributions is 14 January 2027.",
       "eventType": "其他",
@@ -528,7 +594,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-27T03:40:06.273981+00:00",
+      "analysisAt": "2026-12-28T04:02:03.265209+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
