@@ -1,15 +1,45 @@
 {
-  "generatedAt": "2026-12-29T05:25:19.584864+00:00",
-  "count": 161,
+  "generatedAt": "2026-12-30T04:21:10.475057+00:00",
+  "count": 163,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
     "analysedThisRun": 8,
     "reanalysedThisRun": 8,
-    "addedThisRun": 0,
-    "pendingCount": 16
+    "addedThisRun": 2,
+    "pendingCount": 18
   },
   "errors": [
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/06_New-and-major-stds/hkfrs18/1navig18.pdf?la=en&hash=55ECF423C6A76FABBA8CD47676EACA8E",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/-/media/HKICPA-Website/New-HKICPA/Standards-and-regulation/SSD/06_New-and-major-stds/hkfrs18/1navig18.pdf?la=en&hash=55ECF423C6A76FABBA8CD47676EACA8E: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /-"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/20231114_ESG-Assurance-Research-2023: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/20231114_ESG-Assurance-Research-2023 (Caused by ConnectTimeoutError(<HTT"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Best-Corporate-Governance-n-ESG-Awards-2022 (Caused by ConnectTim"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021-results-announcement (Caused by ConnectT"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/BCG-and-ESG-Awards-2021: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/BCG-and-ESG-Awards-2021 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hki"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change",
+      "error": "Request failed after 3 attempts: https://www.hkicpa.org.hk/en/News/News-Release/Accountants-taking-on-climate-change: HTTPSConnectionPool(host='www.hkicpa.org.hk', port=443): Max retries exceeded with url: /en/News/News-Release/Accountants-taking-on-climate-change (Caused by ConnectTimeoutError(<HTT"
+    },
     {
       "source": "欧盟理事会",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/",
@@ -33,6 +63,65 @@
   ],
   "items": [
     {
+      "id": "0a032c5d3fb6f543",
+      "title": "E-learning: HKFRS 13 Fair Value Measurement:  What Preparers and Auditors need to get right",
+      "datePublished": "2026-12-30",
+      "jurisdiction": "香港",
+      "authority": "香港会计师公会",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "财务准则",
+      "legalStatus": "动态",
+      "originalUrl": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a1cdfa4d01a20cc7b62d7de8",
+      "linkVerified": true,
+      "contentHash": "94cd78332969754cdab16bbb39dff17366519bb5d9a6858d08e6dfab0850c8fb",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
+      "oneLiner": "overview & stats",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "If you have already registered an LMS account, you will be able to access the course within 24 hours.",
+          "evidence": "If you have already registered an LMS account, you will be able to acc"
+        },
+        {
+          "fact": "The viewing period is 180 days.",
+          "evidence": "The viewing period is 180 days."
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "If you have already registered an LMS account, you will be able to access the course within 24 hours.",
+        "The viewing period is 180 days."
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
       "id": "92bd044d41db3259",
       "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
       "datePublished": "2026-12-28",
@@ -46,7 +135,7 @@
       "originalUrl": "https://www.mofcom.gov.cn/zcjd/dwmy/art/2026/art_2d862b31d7bd4d5b9aa69e78c4a9cb92.html",
       "linkVerified": true,
       "contentHash": "af54ab1e44cc4c1a181c7f50499faeda6411ebda7133e84bc9930ee2b17f0f5d",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
@@ -89,7 +178,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -117,7 +206,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261226_1192207.shtml",
       "linkVerified": true,
       "contentHash": "e0da09ac26e005b7e08d5684d7537cf70323fb9568482055f1fd1857c88ae476",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -148,7 +237,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -173,7 +262,7 @@
       "originalUrl": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_4adf0d33e14749a687bc34ed1fd5025e.html",
       "linkVerified": true,
       "contentHash": "174ea8aef3609b14d17a7ae1a285f4b13ba67771963920601b7cb4d1c32dc684",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
@@ -212,7 +301,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -239,7 +328,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261225_1192194.shtml",
       "linkVerified": true,
       "contentHash": "5758b39c0caf696e168a15b6f6d60cf68e25ae88981a750a994ff0366d0e2fb7",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -270,7 +359,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -295,7 +384,7 @@
       "originalUrl": "https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en",
       "linkVerified": true,
       "contentHash": "dee9390bdf1deed82897d540ed54c0ec0bfc7d9e6ddc3f94a9b765a19e491bb7",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "The Regulation suspending the obligation under the Packaging and Packaging Waste Regulation (PPWR) for certain EU producers to appoint an authorised representative in other Member States was published today.",
       "eventType": "其他",
@@ -330,7 +419,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -356,7 +445,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191969.shtml",
       "linkVerified": true,
       "contentHash": "a23a1c8ec9e71b9d2fda3f16fd70886ed2dad57b3c300b8dabaa65c4564e6926",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -387,7 +476,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -412,7 +501,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191963.shtml",
       "linkVerified": true,
       "contentHash": "37e84a8d6998a459066000605ebba066b1605ef6de95fc3e3dc50eb7738d46e4",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -443,7 +532,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -468,7 +557,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261218_1190127.shtml",
       "linkVerified": true,
       "contentHash": "0329ed5b0d0ff6b31548a770cebb214f824582fd0d0aff69a14ce8110ad14b5a",
-      "collectedAt": "2026-12-29T05:25:19.584864+00:00",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -499,7 +588,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-29T05:25:19.584864+00:00",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -1273,6 +1362,70 @@
         "待定：欧盟公布国家风险分级（高、标准、低）名单（直接决定企业从不同国家采购适用的尽职调查严格程度，影响供应链布局。）",
         "12月30日：EUDR法规正式适用，合规义务生效（未提交尽职调查声明的相关产品将被禁止进入或出口欧盟市场。）"
       ]
+    },
+    {
+      "id": "6b171912d97ddb4d",
+      "title": "关于XPG2平台设备节能降碳升级改造项目环境影响报告表的批复",
+      "datePublished": "2026-12-15",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "水",
+      "legalStatus": "动态",
+      "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk11/202612/t20261229_1192359.html",
+      "linkVerified": true,
+      "contentHash": "f41773c8e368db683a3d3ee668012729330d0afa1303396fcd6680063f14302d",
+      "collectedAt": "2026-12-30T04:21:10.475057+00:00",
+      "oneLiner": "中华人民共和国生态环境部",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "一、该项目拟拆除1座三甘醇设备，在原三甘醇设备区域新建1座压缩机房，内设2台电驱气举压缩机（单台设计规模为20×104立方米/天），将现有3台燃气驱动气举压缩机转为备用。",
+          "evidence": "一、该项目拟拆除1座三甘醇设备，在原三甘醇设备区域新建1座压缩机房，内设2台电驱气举压缩机（单台设计规模为20×104立方米/天），将现有3"
+        },
+        {
+          "fact": "请你公司自批复之日起30个工作日内将经批准的报告表送海河北海局、河北省生态环境厅，并及时将项目竣工验收报告报海河北海局、河北省生态环境厅备案。",
+          "evidence": "请你公司自批复之日起30个工作日内将经批准的报告表送海河北海局、河北省生态环境厅，并及时将项目竣工验收报告报海河北海局、河北省生态环境厅备案"
+        },
+        {
+          "fact": "版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号",
+          "evidence": "版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 1"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2026-12-30T04:21:10.475057+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "一、该项目拟拆除1座三甘醇设备，在原三甘醇设备区域新建1座压缩机房，内设2台电驱气举压缩机（单台设计规模为20×104立方米/天），将现有3台燃气驱动气举压缩机转为备用。",
+        "请你公司自批复之日起30个工作日内将经批准的报告表送海河北海局、河北省生态环境厅，并及时将项目竣工验收报告报海河北海局、河北省生态环境厅备案。",
+        "版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号"
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
     },
     {
       "id": "5148479ca04ecf9b",
