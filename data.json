@@ -1,15 +1,25 @@
 {
-  "generatedAt": "2026-12-31T04:31:50.465345+00:00",
-  "count": 164,
+  "generatedAt": "2027-01-01T04:47:59.698880+00:00",
+  "count": 167,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
     "analysedThisRun": 8,
     "reanalysedThisRun": 8,
-    "addedThisRun": 1,
-    "pendingCount": 19
+    "addedThisRun": 3,
+    "pendingCount": 22
   },
   "errors": [
+    {
+      "source": "香港会计师公会",
+      "url": "https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a1cdfa4d01a20cc7b62d7de8",
+      "error": "Request failed after 3 attempts: https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a1cdfa4d01a20cc7b62d7de8: 500 Server Error: Internal Server Error for url: https://mas.hkicpa.org.hk/mycpa/public/event/view/40289545a1cdfa4d01a20cc7b62d7de8"
+    },
+    {
+      "source": "香港会计师公会",
+      "url": "https://mas.hkicpa.org.hk/mycpa/public/event/view/402895459f0431d0019f5ad645db20bf",
+      "error": "Request failed after 3 attempts: https://mas.hkicpa.org.hk/mycpa/public/event/view/402895459f0431d0019f5ad645db20bf: 500 Server Error: Internal Server Error for url: https://mas.hkicpa.org.hk/mycpa/public/event/view/402895459f0431d0019f5ad645db20bf"
+    },
     {
       "source": "欧盟理事会",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/",
@@ -32,6 +42,124 @@
     }
   ],
   "items": [
+    {
+      "id": "11a55e769e67c5fd",
+      "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+      "datePublished": "2026-12-31",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "热点新闻",
+      "topic": "全球与贸易",
+      "legalStatus": "动态",
+      "originalUrl": "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261231_1192769.shtml",
+      "linkVerified": true,
+      "contentHash": "7a8e7561d3c7117229f50a77e7edbab1067c4cea6d5446ffe3da77611d0a8fc6",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "oneLiner": "中华人民共和国生态环境部",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号",
+          "evidence": "版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 1"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号"
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
+      "id": "25f0bc1c22139064",
+      "title": "关于发布2024年电力二氧化碳排放因子的公告",
+      "datePublished": "2026-12-31",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "气候",
+      "legalStatus": "动态",
+      "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202612/t20261231_1192763.html",
+      "linkVerified": true,
+      "contentHash": "f5c4e1e8013fa0ddb66fb7a0361d73a3a89f8199585e722140a3f8a5f165ee1b",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "oneLiner": "中华人民共和国生态环境部",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "同时，根据国家能源局提供的各省份分类型调入调出电量，对区域和省级电力平均二氧化碳排放因子计算方法进行调整，并根据最新计算方法以及国家统计局第五次全国经济普查后修订数据，对2021—2023年电力二氧化碳排放因子进行回算，供核算电力消费的二氧化碳排放量时参考使用。",
+          "evidence": "同时，根据国家能源局提供的各省份分类型调入调出电量，对区域和省级电力平均二氧化碳排放因子计算方法进行调整，并根据最新计算方法以及国家统计局第"
+        },
+        {
+          "fact": "2021—2024年电力二氧化碳排放因子\n2.",
+          "evidence": "2021—2024年电力二氧化碳排放因子\n2."
+        },
+        {
+          "fact": "2021—2024年电力二氧化碳排放因子计算说明\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号",
+          "evidence": "2021—2024年电力二氧化碳排放因子计算说明\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "同时，根据国家能源局提供的各省份分类型调入调出电量，对区域和省级电力平均二氧化碳排放因子计算方法进行调整，并根据最新计算方法以及国家统计局第五次全国经济普查后修订数据，对2021—2023年电力二氧化碳排放因子进行回算，供核算电力消费的二氧化碳排放量时参考使用。",
+        "2021—2024年电力二氧化碳排放因子\n2.",
+        "2021—2024年电力二氧化碳排放因子计算说明\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号"
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
     {
       "id": "0a032c5d3fb6f543",
       "title": "E-learning: HKFRS 13 Fair Value Measurement:  What Preparers and Auditors need to get right",
@@ -107,7 +235,8 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261230_1192661.shtml",
       "linkVerified": true,
       "contentHash": "7f181e150de634eaa3fc4b57779b055d995481e8c75568222d0ac404423ff235",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
       "keyFacts": [
@@ -133,16 +262,91 @@
       "analystJudgement": "待分析",
       "confidence": "低",
       "gaps": [
-        "Reached MAX_ANALYSIS_PER_RUN"
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
       "industries": [],
       "keyPoints": [
         "版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号"
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
+      "id": "55c5055e942dcefd",
+      "title": "公布2027年新西兰羊毛和毛条、澳大利亚羊毛进口国别关税配额管理实施细则",
+      "datePublished": "2026-12-30",
+      "jurisdiction": "中国",
+      "authority": "商务部",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "热点新闻",
+      "topic": "全球与贸易",
+      "legalStatus": "已通过/发布",
+      "originalUrl": "http://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_0f3f1edf00b7468986b051660bc37c92.html",
+      "linkVerified": true,
+      "contentHash": "307f1dc0aed6c562d5702a51c7c3872d1be9752d79e1e42216d8e405f556b8ab",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "oneLiner": "已收录原文，独立专业分析待生成。",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "实行国别关税配额管理的羊毛、毛条税目见附件 1 。",
+          "evidence": "实行国别关税配额管理的羊毛、毛条税目见附件 1 。"
+        },
+        {
+          "fact": "当发放数量累计达到 20 27 年 国别 关税配额总量，商务部停止接受申请。",
+          "evidence": "当发放数量累计达到 20 27 年 国别 关税配额总量，商务部停止接受申请。"
+        },
+        {
+          "fact": "20 27 年 国别 关税配额申请 企业应符合以下 基本条 件：\n（一） 20 27 年 1 月 1 日前在市场监督管理部门登记注册 ；",
+          "evidence": "20 27 年 国别 关税配额申请 企业应符合以下 基本条 件：\n（一） 20 27 年 1 月 1 日前在市场监督管理部门登记注册 ；"
+        },
+        {
+          "fact": "（二） 没有违反《农产品进口关税配额管理暂行办法》和《 2026 年羊毛、毛条进口国别关税配额管理实施细则》的行为；",
+          "evidence": "（二） 没有违反《农产品进口关税配额管理暂行办法》和《 2026 年羊毛、毛条进口国别关税配额管理实施细则》的行为；"
+        },
+        {
+          "fact": "在具备上述 基本 条件的前提下， 国别 关税配额申请 企业 还必须符合下列条件之一：\n（一）持有 2026 年 国别 关税配额且有进口实绩（不包括代理进口）的企业（以下称有实绩申请者）；",
+          "evidence": "在具备上述 基本 条件的前提下， 国别 关税配额申请 企业 还必须符合下列条件之一：\n（一）持有 2026 年 国别 关税配额且有进口实绩（"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "实行国别关税配额管理的羊毛、毛条税目见附件 1 。",
+        "当发放数量累计达到 20 27 年 国别 关税配额总量，商务部停止接受申请。",
+        "20 27 年 国别 关税配额申请 企业应符合以下 基本条 件：\n（一） 20 27 年 1 月 1 日前在市场监督管理部门登记注册 ；",
+        "（二） 没有违反《农产品进口关税配额管理暂行办法》和《 2026 年羊毛、毛条进口国别关税配额管理实施细则》的行为；",
+        "在具备上述 基本 条件的前提下， 国别 关税配额申请 企业 还必须符合下列条件之一：\n（一）持有 2026 年 国别 关税配额且有进口实绩（不包括代理进口）的企业（以下称有实绩申请者）；"
       ],
       "actionsLegacy": [],
       "watchItems": []
@@ -161,7 +365,7 @@
       "originalUrl": "https://www.mofcom.gov.cn/zcjd/dwmy/art/2026/art_2d862b31d7bd4d5b9aa69e78c4a9cb92.html",
       "linkVerified": true,
       "contentHash": "af54ab1e44cc4c1a181c7f50499faeda6411ebda7133e84bc9930ee2b17f0f5d",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
       "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
@@ -204,7 +408,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -232,7 +436,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261226_1192207.shtml",
       "linkVerified": true,
       "contentHash": "e0da09ac26e005b7e08d5684d7537cf70323fb9568482055f1fd1857c88ae476",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -263,7 +467,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -288,7 +492,7 @@
       "originalUrl": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_4adf0d33e14749a687bc34ed1fd5025e.html",
       "linkVerified": true,
       "contentHash": "174ea8aef3609b14d17a7ae1a285f4b13ba67771963920601b7cb4d1c32dc684",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
       "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
@@ -327,7 +531,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -354,7 +558,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261225_1192194.shtml",
       "linkVerified": true,
       "contentHash": "5758b39c0caf696e168a15b6f6d60cf68e25ae88981a750a994ff0366d0e2fb7",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -385,7 +589,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -410,7 +614,7 @@
       "originalUrl": "https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en",
       "linkVerified": true,
       "contentHash": "dee9390bdf1deed82897d540ed54c0ec0bfc7d9e6ddc3f94a9b765a19e491bb7",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
       "pinned": false,
       "oneLiner": "The Regulation suspending the obligation under the Packaging and Packaging Waste Regulation (PPWR) for certain EU producers to appoint an authorised representative in other Member States was published today.",
       "eventType": "其他",
@@ -445,7 +649,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -471,7 +675,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191969.shtml",
       "linkVerified": true,
       "contentHash": "a23a1c8ec9e71b9d2fda3f16fd70886ed2dad57b3c300b8dabaa65c4564e6926",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -502,7 +706,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -527,7 +731,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261222_1191963.shtml",
       "linkVerified": true,
       "contentHash": "37e84a8d6998a459066000605ebba066b1605ef6de95fc3e3dc50eb7738d46e4",
-      "collectedAt": "2026-12-31T04:31:50.465345+00:00",
+      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -558,7 +762,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2026-12-31T04:31:50.465345+00:00",
+      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
