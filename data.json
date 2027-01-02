@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T04:47:59.698880+00:00",
-  "count": 167,
+  "generatedAt": "2027-01-02T04:15:47.692926+00:00",
+  "count": 169,
   "analysis": {
     "mode": "independent-per-article",
     "model": "qwen3.7-plus",
     "analysedThisRun": 8,
     "reanalysedThisRun": 8,
-    "addedThisRun": 3,
-    "pendingCount": 22
+    "addedThisRun": 2,
+    "pendingCount": 24
   },
   "errors": [
     {
@@ -56,7 +56,8 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/gwywj/202612/t20261231_1192769.shtml",
       "linkVerified": true,
       "contentHash": "7a8e7561d3c7117229f50a77e7edbab1067c4cea6d5446ffe3da77611d0a8fc6",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
+      "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
       "keyFacts": [
@@ -82,12 +83,13 @@
       "analystJudgement": "待分析",
       "confidence": "低",
       "gaps": [
-        "Reached MAX_ANALYSIS_PER_RUN"
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
       "industries": [],
       "keyPoints": [
@@ -110,7 +112,8 @@
       "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202612/t20261231_1192763.html",
       "linkVerified": true,
       "contentHash": "f5c4e1e8013fa0ddb66fb7a0361d73a3a89f8199585e722140a3f8a5f165ee1b",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
+      "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
       "keyFacts": [
@@ -144,18 +147,78 @@
       "analystJudgement": "待分析",
       "confidence": "低",
       "gaps": [
-        "Reached MAX_ANALYSIS_PER_RUN"
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
       "industries": [],
       "keyPoints": [
         "同时，根据国家能源局提供的各省份分类型调入调出电量，对区域和省级电力平均二氧化碳排放因子计算方法进行调整，并根据最新计算方法以及国家统计局第五次全国经济普查后修订数据，对2021—2023年电力二氧化碳排放因子进行回算，供核算电力消费的二氧化碳排放量时参考使用。",
         "2021—2024年电力二氧化碳排放因子\n2.",
         "2021—2024年电力二氧化碳排放因子计算说明\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号"
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
+      "id": "7479dbc5d00d2493",
+      "title": "关于印发《县城黑臭水体治理攻坚行动计划》的通知",
+      "datePublished": "2026-12-31",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "水",
+      "legalStatus": "已通过/发布",
+      "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202612/t20261231_1192744.html",
+      "linkVerified": true,
+      "contentHash": "051bbaa6e26688425342f13bbf510ebb4c5ded647a03a4ce68cdf6593e135555",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
+      "oneLiner": "中华人民共和国生态环境部",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "专家解读 | 治理县城黑臭水体，夯实美丽中国建设基础\n2.",
+          "evidence": "专家解读 | 治理县城黑臭水体，夯实美丽中国建设基础\n2."
+        },
+        {
+          "fact": "一图读懂 | 《县城黑臭水体治理攻坚行动计划》\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号",
+          "evidence": "一图读懂 | 《县城黑臭水体治理攻坚行动计划》\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "专家解读 | 治理县城黑臭水体，夯实美丽中国建设基础\n2.",
+        "一图读懂 | 《县城黑臭水体治理攻坚行动计划》\n版权所有：中华人民共和国生态环境部 | ICP备案编号: 京ICP备05009132号\n网站标识码：bm17000009 | 京公网安备 11040102700072号"
       ],
       "actionsLegacy": [],
       "watchItems": []
@@ -235,7 +298,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261230_1192661.shtml",
       "linkVerified": true,
       "contentHash": "7f181e150de634eaa3fc4b57779b055d995481e8c75568222d0ac404423ff235",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -266,7 +329,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -291,7 +354,8 @@
       "originalUrl": "http://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_0f3f1edf00b7468986b051660bc37c92.html",
       "linkVerified": true,
       "contentHash": "307f1dc0aed6c562d5702a51c7c3872d1be9752d79e1e42216d8e405f556b8ab",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
+      "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
       "keyFacts": [
@@ -333,12 +397,13 @@
       "analystJudgement": "待分析",
       "confidence": "低",
       "gaps": [
-        "Reached MAX_ANALYSIS_PER_RUN"
+        "Independent analysis failed: 403 Client Error: Forbidden for url: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
+      "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
       "industries": [],
       "keyPoints": [
@@ -365,7 +430,7 @@
       "originalUrl": "https://www.mofcom.gov.cn/zcjd/dwmy/art/2026/art_2d862b31d7bd4d5b9aa69e78c4a9cb92.html",
       "linkVerified": true,
       "contentHash": "af54ab1e44cc4c1a181c7f50499faeda6411ebda7133e84bc9930ee2b17f0f5d",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
       "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
@@ -408,7 +473,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -418,6 +483,80 @@
         "2023年以来，中方基于美国履行世贸组织规则义务的客观情况，连续发布美国履行世贸组织规则义务情况年度报告，表达对美国破坏多边贸易体制、实施贸易霸凌、操纵产业政策双重标准、扰乱全球产业链供应链等政策措施的关切。",
         "基于上述情况，商务部发布2026年报告，继续表达对美国相关政策措施的严重关切。",
         "中方希望通过2026年报告的发布，敦促美方切实纠正错误做法，遵守世贸组织规则，履行成员应尽义务，与包括中国在内的其他成员一道，共同维护多边贸易体制，推动世贸组织改革，营造稳定的全球贸易和投资环境，维护全球产业链供应链畅通。"
+      ],
+      "actionsLegacy": [],
+      "watchItems": []
+    },
+    {
+      "id": "dc2a62ff38499ab0",
+      "title": "关于进一步加强新生产机动车和非道路移动机械排放达标监管工作的通知",
+      "datePublished": "2026-12-28",
+      "jurisdiction": "中国",
+      "authority": "生态环境部政策文件",
+      "sourceType": "official",
+      "sourceTier": "S",
+      "section": "政策法规",
+      "topic": "大气污染物",
+      "legalStatus": "已通过/发布",
+      "originalUrl": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202612/t20261231_1192706.html",
+      "linkVerified": true,
+      "contentHash": "ff8c84c6733e5015dba357933e841b373cc2881fbff7a4ed2aac08c55fbd5ba4",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
+      "oneLiner": "中华人民共和国生态环境部",
+      "eventType": "其他",
+      "keyFacts": [
+        {
+          "fact": "生态环境部综合考虑排放控制技术成熟度、历史违法表现、在用车定期排放检验结果、远程排放终端信息、生产一致性合规风险、环保信息公开合规性、信访投诉举报、社会关注度等因素，利用全国移动源环境监管平台大数据算法模型，智能筛选高排放风险车（机）型（筛选方法见附件1），根据历史数据和监管情况动态更新。",
+          "evidence": "生态环境部综合考虑排放控制技术成熟度、历史违法表现、在用车定期排放检验结果、远程排放终端信息、生产一致性合规风险、环保信息公开合规性、信访投"
+        },
+        {
+          "fact": "其中，重型汽车及发动机任务不少于高排放风险车（机）型总量的25%，轻型汽车任务不少于高排放风险车型总量的10%，摩托车、非道路移动机械及发动机任务不少于高排放风险车（机）型总量的5%。",
+          "evidence": "其中，重型汽车及发动机任务不少于高排放风险车（机）型总量的25%，轻型汽车任务不少于高排放风险车型总量的10%，摩托车、非道路移动机械及发动"
+        },
+        {
+          "fact": "同一车（机）型年度检查不超过1次，上一年度检查合格的车（机）型，下一年度原则上不再进行检查；",
+          "evidence": "同一车（机）型年度检查不超过1次，上一年度检查合格的车（机）型，下一年度原则上不再进行检查；"
+        },
+        {
+          "fact": "每次至少安排2名熟悉排放达标监管工作、具备行政执法资格的人员，有条件的可联合市场监管等部门共同开展，必要时可由检验检测机构专业技术人员协助检查。",
+          "evidence": "每次至少安排2名熟悉排放达标监管工作、具备行政执法资格的人员，有条件的可联合市场监管等部门共同开展，必要时可由检验检测机构专业技术人员协助检"
+        },
+        {
+          "fact": "核验样车（机）后进行封样处理（封样要求见附件2），记录封样人和封样日期，规范填写工作用表（在全国移动源环境监管平台下载）。",
+          "evidence": "核验样车（机）后进行封样处理（封样要求见附件2），记录封样人和封样日期，规范填写工作用表（在全国移动源环境监管平台下载）。"
+        }
+      ],
+      "professionalAnalysis": "独立专业分析待生成。",
+      "plainLanguage": "已保存原文事实，待配置分析模型后补充逐条解读。",
+      "companyImpact": {
+        "financial": "待分析",
+        "compliance": "待分析",
+        "operations": "待分析",
+        "supplyChain": "待分析",
+        "disclosure": "待分析",
+        "strategy": "待分析"
+      },
+      "affectedIndustries": [],
+      "affectedCompanyProfile": [],
+      "actions": [],
+      "monitoring": [],
+      "analystJudgement": "待分析",
+      "confidence": "低",
+      "gaps": [
+        "Reached MAX_ANALYSIS_PER_RUN"
+      ],
+      "analysisMethod": "待分析",
+      "analysisStatus": "pending",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
+      "analysisPromptVersion": "v4-independent-2026-11",
+      "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
+      "industries": [],
+      "keyPoints": [
+        "生态环境部综合考虑排放控制技术成熟度、历史违法表现、在用车定期排放检验结果、远程排放终端信息、生产一致性合规风险、环保信息公开合规性、信访投诉举报、社会关注度等因素，利用全国移动源环境监管平台大数据算法模型，智能筛选高排放风险车（机）型（筛选方法见附件1），根据历史数据和监管情况动态更新。",
+        "其中，重型汽车及发动机任务不少于高排放风险车（机）型总量的25%，轻型汽车任务不少于高排放风险车型总量的10%，摩托车、非道路移动机械及发动机任务不少于高排放风险车（机）型总量的5%。",
+        "同一车（机）型年度检查不超过1次，上一年度检查合格的车（机）型，下一年度原则上不再进行检查；",
+        "每次至少安排2名熟悉排放达标监管工作、具备行政执法资格的人员，有条件的可联合市场监管等部门共同开展，必要时可由检验检测机构专业技术人员协助检查。",
+        "核验样车（机）后进行封样处理（封样要求见附件2），记录封样人和封样日期，规范填写工作用表（在全国移动源环境监管平台下载）。"
       ],
       "actionsLegacy": [],
       "watchItems": []
@@ -436,7 +575,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261226_1192207.shtml",
       "linkVerified": true,
       "contentHash": "e0da09ac26e005b7e08d5684d7537cf70323fb9568482055f1fd1857c88ae476",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -467,7 +606,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -492,7 +631,7 @@
       "originalUrl": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_4adf0d33e14749a687bc34ed1fd5025e.html",
       "linkVerified": true,
       "contentHash": "174ea8aef3609b14d17a7ae1a285f4b13ba67771963920601b7cb4d1c32dc684",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
       "pinned": false,
       "oneLiner": "已收录原文，独立专业分析待生成。",
       "eventType": "其他",
@@ -531,7 +670,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
@@ -558,7 +697,7 @@
       "originalUrl": "https://www.mee.gov.cn/zcwj/zcjd/202612/t20261225_1192194.shtml",
       "linkVerified": true,
       "contentHash": "5758b39c0caf696e168a15b6f6d60cf68e25ae88981a750a994ff0366d0e2fb7",
-      "collectedAt": "2027-01-01T04:47:59.698880+00:00",
+      "collectedAt": "2027-01-02T04:15:47.692926+00:00",
       "pinned": false,
       "oneLiner": "中华人民共和国生态环境部",
       "eventType": "其他",
@@ -589,7 +728,7 @@
       ],
       "analysisMethod": "待分析",
       "analysisStatus": "pending",
-      "analysisAt": "2027-01-01T04:47:59.698880+00:00",
+      "analysisAt": "2027-01-02T04:15:47.692926+00:00",
       "analysisPromptVersion": "v4-independent-2026-11",
       "impactLevel": "中",
       "hkImpact": "财务：待分析\n合规：待分析\n运营：待分析\n供应链：待分析\n披露：待分析\n战略：待分析",
